@@ -18,9 +18,18 @@ export default function NotFound() {
         We couldn&apos;t find the page you were looking for. It may have moved
         or never existed.
       </p>
-      <ButtonLink href="/" className="mt-8">
-        Back to home
-      </ButtonLink>
+      <div className="mt-8 flex flex-wrap justify-center gap-3">
+        <ButtonLink href="/">Back to home</ButtonLink>
+        <ButtonLink href="/destinations" variant="secondary">
+          Destinations
+        </ButtonLink>
+        <ButtonLink href="/tools" variant="secondary">
+          Free travel tools
+        </ButtonLink>
+        <ButtonLink href="/travel-planner" variant="secondary">
+          AI trip planner
+        </ButtonLink>
+      </div>
     </Container>
   );
 }

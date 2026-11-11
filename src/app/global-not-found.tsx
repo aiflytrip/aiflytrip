@@ -27,7 +27,7 @@ export default function GlobalNotFound() {
           or never existed.
         </p>
         <nav
-          aria-label="Home pages"
+          aria-label="Useful pages"
           className="mt-8 flex flex-wrap justify-center gap-3 text-sm"
         >
           <Link
@@ -35,6 +35,24 @@ export default function GlobalNotFound() {
             className="rounded-full bg-primary px-5 py-2.5 font-semibold text-primary-foreground hover:bg-primary-hover"
           >
             Back to home
+          </Link>
+          <Link
+            href="/destinations"
+            className="rounded-full border border-white/10 px-5 py-2.5 font-medium hover:border-white/25"
+          >
+            Destinations
+          </Link>
+          <Link
+            href="/tools"
+            className="rounded-full border border-white/10 px-5 py-2.5 font-medium hover:border-white/25"
+          >
+            Free travel tools
+          </Link>
+          <Link
+            href="/travel-planner"
+            className="rounded-full border border-white/10 px-5 py-2.5 font-medium hover:border-white/25"
+          >
+            AI trip planner
           </Link>
           <Link
             href="/es"
