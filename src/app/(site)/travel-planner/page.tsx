@@ -53,7 +53,7 @@ const FAQS: Faq[] = [
   {
     question: "Is the AI trip planner free, and do I need an account?",
     answer:
-      "The planner is free and you don't need an account to create a plan: you can start straight away as a guest, and your plans stay private to you. Create a free account if you want to keep your plans across devices or get the optional PDF.",
+      "The planner is free and you don't need an account to create a plan: you can start straight away as a guest, and your plans stay private to you. There is a fair-use limit of up to 2 plans per hour as a guest, or 5 per hour with a free account. Create a free account if you want to keep your plans across devices or get the optional PDF.",
   },
   {
     question: "Can I get my itinerary in Spanish or French?",
