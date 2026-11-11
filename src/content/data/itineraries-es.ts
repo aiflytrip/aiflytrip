@@ -483,4 +483,162 @@ export const spanishItineraries: ItineraryInput[] = [
     },
     sources: [SOURCES.romeEs, SOURCES.italyEs, SOURCES.trenitaliaEs],
   },
+  {
+    slug: "espana-en-7-dias",
+    locale: "es",
+    translationOf: "spain-7-days",
+    destination: "/es/destinos/espana",
+    name: "España en 7 días",
+    status: "published",
+    lastReviewed: "2026-11-11",
+    title: "España en 7 días: Madrid, Andalucía y Barcelona",
+    description:
+      "Siete días por España en tren de alta velocidad: Madrid, Córdoba, Sevilla, Granada y Barcelona, con planes diarios, consejos de horarios y formas de adaptarlo.",
+    headline: "España en 7 días: un itinerario en tren de alta velocidad",
+    intro:
+      "Este plan une las dos grandes ciudades de España con los monumentos clásicos de Andalucía en una semana, usando trenes de alta velocidad entre bases para no perder ningún día en aeropuertos. Supone llegar a Madrid y salir desde Barcelona (o al revés), alojarse en tres bases —Madrid, Sevilla o Granada, y Barcelona— y reservar dos cosas con mucha antelación: la Alhambra de Granada y la Sagrada Família de Barcelona, cuyas entradas con hora se agotan.",
+    days: 7,
+    bestFor: ["Primeras visitas", "Viajes en tren", "Historia y gastronomía"],
+    plan: [
+      {
+        title: "Llegada a Madrid: el centro antiguo",
+        morning:
+          "Llega y acomódate en tu base en el centro. Si aterrizas por la mañana, deja las maletas y pasea por las calles de la época de los Austrias en torno a la Plaza Mayor para orientarte, en lugar de empezar cansado con un gran monumento.",
+        afternoon:
+          "Mira la zona del Palacio Real y la Catedral de la Almudena por fuera o por dentro, y luego camina por el centro antiguo hasta la Puerta del Sol y el Mercado de San Miguel para probar por primera vez la gastronomía española.",
+        evening:
+          "Pica de bar en bar por La Latina, comiendo en horario local desde alrededor de las 9 de la noche. Mantén la primera noche sencilla; el viaje se complica a partir de aquí.",
+        tip: "Alójate cerca de Sol, la Gran Vía o el Paseo del Arte para que la mayor parte de Madrid, y la estación de Atocha para tu tren siguiente, queden a pie o a un corto trayecto en metro.",
+      },
+      {
+        title: "Madrid: arte y el Retiro",
+        morning:
+          "Elige un gran museo y hazlo bien a la hora de apertura: el Prado para pintura clásica, o el Reina Sofía para arte moderno y el Guernica. Reserva entrada con hora donde se ofrezca.",
+        afternoon:
+          "Sube por el Paseo del Arte hasta el Retiro para una tarde tranquila: el estanque para barcas, el Palacio de Cristal y las avenidas arboladas. Cruza después a Malasaña o Chueca para cafés y tiendas pequeñas.",
+        evening:
+          "Tómate una comida larga y tardía o una noche de tapas en el barrio que más te haya gustado, y acuéstate pronto antes del tren del día siguiente hacia el sur.",
+      },
+      {
+        title: "Tren a Córdoba, noche en Sevilla",
+        morning:
+          "Toma un tren de alta velocidad por la mañana desde Madrid Atocha hacia Andalucía y haz parada en Córdoba. Deja el equipaje en la estación o en tu punto de parada y camina hasta el casco antiguo.",
+        afternoon:
+          "Visita la Mezquita, la gran mezquita-catedral de Córdoba, y luego pasea por las calles y patios del antiguo barrio judío que la rodea. Dedícale un par de horas en lugar de ver el edificio con prisas.",
+        evening:
+          "Continúa en tren hasta Sevilla, acomódate en tu base en el casco antiguo o cerca de él, y da un primer paseo nocturno por la catedral iluminada y las calles de Santa Cruz.",
+        tip: "Dividir el trayecto Madrid–Sevilla en Córdoba convierte un día de traslado en uno de los momentos destacados del viaje, y ambos tramos son trenes de alta velocidad sencillos.",
+      },
+      {
+        title: "Sevilla: catedral, Alcázar y el río",
+        morning:
+          "Empieza por la Catedral de Sevilla y su torre de la Giralda a primera hora del día, y luego cruza al Real Alcázar, el palacio real de jardines y salones alicatados de al lado. Reserva ambas con antelación en temporada alta.",
+        afternoon:
+          "Descansa durante las horas de más calor, como hacen los sevillanos, y luego camina hasta la Plaza de España y el Parque de María Luisa a última hora de la tarde, cuando la luz sobre los azulejos está en su mejor momento.",
+        evening:
+          "Cruza el río hasta Triana para cenar entre talleres de cerámica y bares junto al río, o asiste a un espectáculo de flamenco en uno de los locales tradicionales pequeños.",
+      },
+      {
+        title: "Granada y la Alhambra",
+        morning:
+          "Viaja de Sevilla a Granada en tren o autobús por la mañana y regístrate cerca del centro o del Albaicín. Si tu franja de la Alhambra es hoy, sube la colina con tiempo de sobra para los controles de entrada.",
+        afternoon:
+          "Visita la Alhambra: los Palacios Nazaríes en tu franja horaria, además de los jardines del Generalife y la fortaleza de la Alcazaba. Es un recinto grande en una colina, así que lleva calzado cómodo y agua.",
+        evening:
+          "Recorre las calles encaladas del Albaicín hasta el Mirador de San Nicolás para ver la clásica puesta de sol de vuelta hacia la Alhambra, y cena en el casco antiguo.",
+        tip: "Tu entrada a la Alhambra indica una hora de acceso concreta para los Palacios Nazaríes. Planifica el resto del recinto en torno a esa franja, y reserva la entrada en cuanto tengas las fechas fijadas.",
+      },
+      {
+        title: "De Granada a Barcelona",
+        morning:
+          "Aprovecha la mañana para lo que te haya quedado: la Catedral de Granada y la Capilla Real, o un comienzo más pausado en el Albaicín si ayer fue intenso. Haz el check-out y dirígete a la estación o al aeropuerto.",
+        afternoon:
+          "Viaja a Barcelona. El tren de alta velocidad ocupa la mayor parte de la tarde; un vuelo corto es la alternativa. En cualquier caso, trata hoy como un día de viaje y llega sin reservas fijas.",
+        evening:
+          "Acomódate en tu base de Barcelona, idealmente en el Eixample, y da un paseo nocturno por el Passeig de Gràcia para ver las casas de Gaudí iluminadas, con una cena tardía cerca.",
+      },
+      {
+        title: "Barcelona: Gaudí y el casco antiguo",
+        morning:
+          "Visita la Sagrada Família en tu franja reservada de la mañana, cuando la luz de las vidrieras es más intensa, y luego camina o toma el metro hasta el Park Güell para sus terrazas de mosaico y vistas sobre la ciudad.",
+        afternoon:
+          "Vuelve al casco antiguo: la catedral y las calles del Barrio Gótico, luego el Museo Picasso y Santa Maria del Mar en El Born. Termina junto al frente marítimo en la Barceloneta si el tiempo acompaña.",
+        evening:
+          "Termina la semana con una cena en El Born o el Eixample, y un último paseo por la Casa Batlló iluminada antes de la salida de mañana.",
+        tip: "Si tu vuelo de vuelta es temprano, cambia el orden de hoy: casco antiguo por la mañana, monumentos de Gaudí por la tarde, y deja la noche libre para hacer las maletas.",
+      },
+    ],
+    adjustments: [
+      {
+        title: "Ritmo más lento: quita una base",
+        detail:
+          "Si tres bases en siete días te parecen demasiados cambios, elige dos: Madrid y Barcelona con una excursión de un día a Sevilla o Granada en tren, o solo Madrid más Andalucía, dejando Barcelona para otro viaje. La ruta funciona por partes; no hay que hacerla toda de una vez.",
+      },
+      {
+        title: "Con diez días",
+        detail:
+          "Añade una segunda noche en Granada para ver la Alhambra sin la presión del viaje, una noche en Córdoba en lugar de una parada, o dos días en Valencia entre Andalucía y Barcelona para la Ciudad de las Artes y las Ciencias y el casco antiguo.",
+      },
+      {
+        title: "Viajar con niños",
+        detail:
+          "Mantén la misma ruta, pero suaviza los días: el estanque para barcas del Retiro en Madrid, las barcas de la Plaza de España en Sevilla y las playas y el acuario de Barcelona dan a los niños espacio para correr, y los trayectos en tren sirven también como descanso.",
+      },
+      {
+        title: "En pleno verano",
+        detail:
+          "Empieza a visitar los monumentos a la hora de apertura, descansa en interior o en tu hotel durante las primeras horas de la tarde en Madrid y Andalucía, y traslada los paseos y miradores a la noche. Lleva agua a todas partes y reserva alojamiento con aire acondicionado.",
+      },
+    ],
+    practicalNotes: [
+      {
+        title: "Qué reservar antes de salir",
+        detail:
+          "Reserva las entradas de la Alhambra (incluida la franja de los Palacios Nazaríes) y de la Sagrada Família en cuanto tengas las fechas fijadas, a través de sus webs oficiales; ambas se agotan. Reserva también pronto los trenes de alta velocidad, ya que las tarifas más baratas de Renfe y de las demás compañías se van primero, y reserva la entrada a la Catedral de Sevilla y al Alcázar en temporada alta.",
+      },
+      {
+        title: "Dónde alojarse en este itinerario",
+        detail:
+          "Alójate en el centro de Madrid, cerca de Sol, la Gran Vía o Atocha, para empezar con facilidad el tren a Córdoba; en el casco antiguo de Sevilla o en Santa Cruz, para ir andando a todas partes; en el centro de Granada o en el Albaicín bajo, para los autobuses a la Alhambra; y en el Eixample de Barcelona, entre el casco antiguo y la Sagrada Família.",
+      },
+      {
+        title: "Cómo moverse entre paradas",
+        detail:
+          "Todos los trayectos largos son trenes de alta velocidad o regionales rápidos reservados a través de Renfe o de la compañía operadora; consulta allí los horarios vigentes en lugar de fiarte de este plan. Llega a las estaciones españolas con tiempo para los controles de andén y de equipaje, que en los servicios de alta velocidad son como los de un aeropuerto.",
+      },
+      {
+        title: "Comer y el ritmo diario",
+        detail:
+          "Planifica en torno a los horarios españoles: el desayuno es ligero, la comida alrededor de las 2 de la tarde suele ser la principal, y la cena rara vez empieza antes de las 9 de la noche. Los monumentos están más tranquilos a primera y última hora, y un descanso a mediodía en verano es una estrategia, no una pérdida de tiempo.",
+      },
+    ],
+    faqs: [
+      {
+        question: "¿Son suficientes siete días para España?",
+        answer:
+          "Siete días bastan para una primera ruta satisfactoria, como esta por Madrid, Andalucía y Barcelona, siempre que aceptes que estás probando regiones en lugar de agotarlas. España es un país grande; las islas Baleares y Canarias, la costa norte y Valencia merecen cada una su propio viaje o una versión más larga de este.",
+      },
+      {
+        question: "¿Hay que reservar la Alhambra con antelación?",
+        answer:
+          "Sí, y cuanto antes mejor. La entrada se controla con entradas con hora que incluyen una franja concreta para los Palacios Nazaríes, y en temporada alta se agotan días o semanas antes. Reserva solo a través de la web oficial de la Alhambra y desconfía de vendedores de terceros que cobran grandes recargos por las mismas entradas.",
+      },
+      {
+        question:
+          "¿Es mejor viajar entre ciudades españolas en tren o en avión?",
+        answer:
+          "Para este itinerario, el tren gana en la mayoría de los tramos: de Madrid a Córdoba y Sevilla, y de Sevilla a Granada, son viajes sencillos de estación a estación sin traslados al aeropuerto. De Granada a Barcelona es el único tramo largo en el que un vuelo corto puede ahorrar varias horas, así que compara ambos para tu fecha y elige según el tiempo total de puerta a puerta.",
+      },
+      {
+        question: "¿Cuál es la mejor época para hacer este itinerario?",
+        answer:
+          "La primavera (de marzo a mayo) y el otoño (de septiembre a octubre) son las mejores para esta ruta, con temperaturas cómodas en las tres regiones. En pleno verano, Andalucía y Madrid son muy calurosas, así que empieza los días pronto y descansa a mediodía; en invierno la ruta sigue funcionando bien, con monumentos más tranquilos y días suaves en el sur.",
+      },
+    ],
+    related: {
+      itineraries: ["lisboa-en-3-dias", "paris-en-3-dias"],
+      guides: ["cuantos-dias-de-viaje", "como-planificar-un-viaje"],
+    },
+    sources: [SOURCES.spain, SOURCES.renfe, SOURCES.esTravelAdvice],
+  },
 ];

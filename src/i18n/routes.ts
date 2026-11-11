@@ -152,6 +152,9 @@ export const DESTINATION_TRANSLATIONS: Record<string, string> = {
   "/destinations/japan/tokyo": "/es/destinos/japon/tokio",
   "/destinations/portugal": "/es/destinos/portugal",
   "/destinations/portugal/lisbon": "/es/destinos/portugal/lisboa",
+  "/destinations/spain": "/es/destinos/espana",
+  "/destinations/spain/madrid": "/es/destinos/espana/madrid",
+  "/destinations/spain/barcelona": "/es/destinos/espana/barcelona",
 };
 
 /**
@@ -168,6 +171,7 @@ export const ITINERARY_TRANSLATIONS: Record<string, string> = {
   "tokyo-5-days": "tokio-en-5-dias",
   "lisbon-3-days": "lisboa-en-3-dias",
   "rome-3-days": "roma-en-3-dias",
+  "spain-7-days": "espana-en-7-dias",
 };
 
 /** Flight search: English and Spanish only (results are noindexed). */

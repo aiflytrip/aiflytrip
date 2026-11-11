@@ -190,6 +190,18 @@ const SPANISH_PHOTO_TEXT: Record<
     alt: "La Torre Eiffel y el puente Alejandro III sobre el Sena, en París, de noche",
     caption: "Torre Eiffel y puente Alejandro III, París",
   },
+  spain: {
+    alt: "El palacio de la Alhambra en Granada con la luz de la tarde, con las montañas nevadas de Sierra Nevada al fondo",
+    caption: "La Alhambra y Sierra Nevada, Granada",
+  },
+  madrid: {
+    alt: "Edificios ornamentados de principios del siglo XX con balcones en la Gran Vía de Madrid",
+    caption: "Gran Vía, Madrid",
+  },
+  barcelona: {
+    alt: "La fachada de la Pasión y las torres de la Sagrada Família en Barcelona, parcialmente andamiadas, con la luz de la tarde",
+    caption: "Sagrada Família, Barcelona",
+  },
 };
 
 /**
