@@ -2,6 +2,7 @@ import { france, paris } from "@/content/data/destinations/france";
 import { italy, rome } from "@/content/data/destinations/italy";
 import { japan, tokyo } from "@/content/data/destinations/japan";
 import { lisbon, portugal } from "@/content/data/destinations/portugal";
+import { barcelona, madrid, spain } from "@/content/data/destinations/spain";
 import { spanishDestinations } from "@/content/data/destinations/spanish";
 import { bagPosts } from "@/content/data/blog-posts-bags";
 import { blogPosts } from "@/content/data/blog-posts";
@@ -66,6 +67,9 @@ export const destinations: Entry<Destination>[] = [
   tokyo,
   portugal,
   lisbon,
+  spain,
+  madrid,
+  barcelona,
   ...spanishDestinations,
 ]
   .map((input) => DestinationSchema.parse(input))

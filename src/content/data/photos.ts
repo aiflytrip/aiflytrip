@@ -115,6 +115,42 @@ export const DESTINATION_PHOTOS: Record<string, DestinationPhoto> = {
     sourceUrl:
       "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_and_Pont_Alexandre_III_at_night.jpg",
   },
+  spain: {
+    src: "/images/destinations/spain.jpg",
+    width: 1800,
+    height: 1200,
+    alt: "The Alhambra palace in Granada in evening light, with the snow-capped Sierra Nevada mountains behind",
+    caption: "The Alhambra and the Sierra Nevada, Granada",
+    author: "Benjamin Smith",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg",
+  },
+  madrid: {
+    src: "/images/destinations/madrid.jpg",
+    width: 1800,
+    height: 1200,
+    alt: "Ornate early twentieth-century buildings with balconies on Madrid's Gran Vía",
+    caption: "Gran Vía, Madrid",
+    author: "Américo Toledano",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Gran_V%C3%ADa_-_Madrid_001.jpg",
+  },
+  barcelona: {
+    src: "/images/destinations/barcelona.jpg",
+    width: 1800,
+    height: 1200,
+    alt: "The Passion façade and towers of the Sagrada Família in Barcelona, partly scaffolded, in evening light",
+    caption: "Sagrada Família, Barcelona",
+    author: "CAPTAIN RAJU",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Sagrada_Fam%C3%ADlia.04.jpg",
+  },
 };
 
 /** Spanish alt text and captions for the destination photos. */
@@ -181,6 +217,8 @@ const PHOTO_BY_AIRPORT: Record<string, string> = {
   HND: "tokyo",
   NRT: "tokyo",
   LIS: "lisbon",
+  MAD: "madrid",
+  BCN: "barcelona",
 };
 
 export function photoForAirport(
