@@ -18,9 +18,9 @@ import { faqLd, graph, webApplicationLd } from "@/features/seo/json-ld";
 import { pageMetadata } from "@/features/seo/metadata";
 
 export const metadata = pageMetadata({
-  title: "Free AI trip planner and travel itinerary generator",
+  title: "AI itinerary generator: free day-by-day trip planner",
   description:
-    "Plan a trip with a free AI travel planner: get a day-by-day travel itinerary, flight options and a budget estimate in minutes. No sign-up needed.",
+    "Create a free day-by-day itinerary with an AI trip planner: your dates, budget, pace and interests become a personal plan with a flight suggestion.",
   path: "/travel-planner",
 });
 
