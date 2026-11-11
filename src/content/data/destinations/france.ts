@@ -163,8 +163,8 @@ export const france: DestinationInput = {
   related: {
     destinations: [
       "/destinations/france/paris",
+      "/destinations/spain",
       "/destinations/italy",
-      "/destinations/portugal",
     ],
     itineraries: ["paris-3-days"],
     guides: [

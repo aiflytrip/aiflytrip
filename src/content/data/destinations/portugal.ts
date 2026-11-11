@@ -163,8 +163,8 @@ export const portugal: DestinationInput = {
   related: {
     destinations: [
       "/destinations/portugal/lisbon",
+      "/destinations/spain",
       "/destinations/france",
-      "/destinations/italy",
     ],
     itineraries: ["lisbon-3-days"],
     guides: [
@@ -342,8 +342,8 @@ export const lisbon: DestinationInput = {
   related: {
     destinations: [
       "/destinations/portugal",
+      "/destinations/spain/madrid",
       "/destinations/france/paris",
-      "/destinations/italy/rome",
     ],
     itineraries: ["lisbon-3-days"],
     guides: [
