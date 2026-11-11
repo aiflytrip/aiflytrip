@@ -611,7 +611,8 @@ export const itineraries: ItineraryInput[] = [
           "Yes, and as early as you can. Entry is controlled by timed tickets that include a specific slot for the Nasrid Palaces, and in busy seasons they sell out days or weeks ahead. Book only through the official Alhambra website, and be wary of third-party sellers charging large markups for the same tickets.",
       },
       {
-        question: "Is it better to travel between Spanish cities by train or plane?",
+        question:
+          "Is it better to travel between Spanish cities by train or plane?",
         answer:
           "For this itinerary, the train wins on most legs: Madrid to Córdoba and Seville, and Seville to Granada, are simple station-to-station journeys with no airport transfers. Granada to Barcelona is the one long leg where a short flight can save several hours, so compare both for your date and choose based on total door-to-door time.",
       },

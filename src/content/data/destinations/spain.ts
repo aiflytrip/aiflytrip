@@ -222,7 +222,8 @@ export const madrid: DestinationInput = {
       {
         name: "Autumn",
         months: "September to October",
-        notes: "Warm days, golden light in Retiro Park and the full cultural calendar back after summer.",
+        notes:
+          "Warm days, golden light in Retiro Park and the full cultural calendar back after summer.",
       },
       {
         name: "Winter",
@@ -325,7 +326,8 @@ export const madrid: DestinationInput = {
         "Three days is a good amount for a first visit: one day for the historic centre and Royal Palace area, one for the Art Walk museums and Retiro Park, and one for neighbourhoods or a day trip to Toledo or Segovia. With only two days, choose a single big museum and focus on the centre.",
     },
     {
-      question: "Which Madrid museum should I choose if I only have time for one?",
+      question:
+        "Which Madrid museum should I choose if I only have time for one?",
       answer:
         "For classical European painting, choose the Prado. For modern art, including Picasso's Guernica, choose the Reina Sofía. The Thyssen-Bornemisza sits between the two and gives the broadest single sweep of Western art, which makes it a good compromise for a first visit.",
     },
