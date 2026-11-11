@@ -406,6 +406,26 @@ export const SOURCES = {
     publisher: "CP – Comboios de Portugal",
     url: "https://www.cp.pt/passageiros/en",
   },
+  spain: {
+    label: "Official tourism website of Spain",
+    publisher: "Turespaña",
+    url: "https://www.spain.info/en/",
+  },
+  madrid: {
+    label: "Official Madrid tourism website",
+    publisher: "Madrid Destino",
+    url: "https://www.esmadrid.com/en",
+  },
+  barcelona: {
+    label: "Official Barcelona tourism website",
+    publisher: "Turisme de Barcelona",
+    url: "https://www.barcelonaturisme.com/",
+  },
+  renfe: {
+    label: "Spanish rail tickets and timetables",
+    publisher: "Renfe",
+    url: "https://www.renfe.com/",
+  },
   auAdvice: {
     label: "Travel advice for every destination",
     publisher: "Smartraveller (Australian Government)",
