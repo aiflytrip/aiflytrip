@@ -82,7 +82,7 @@ export const hackPosts: PostInput[] = [
       {
         heading: "Hacks that usually don't work",
         paragraphs: [
-          "Some popular tips are out of date or simply myths. Searching in a private browser window to see lower prices is a common example: fares change constantly because seats sell, not because a site remembers you. Booking on a particular day of the week is another; there's no reliable cheapest day to buy.",
+          "Some popular tips are out of date or simply myths. Searching in a private browser window to see lower prices is a common example: fares change constantly because seats sell, not because a site remembers you. Booking on a particular day of the week is another; there's no reliable cheapest day to buy. Our guide to [how airline pricing works](/blog/how-airline-pricing-works) explains the fare system behind all of this.",
           "Skipping the last leg of a ticket (sometimes called hidden-city ticketing) can break the airline's terms, cancel your return flight and is impossible with checked bags. Fake flight reservations for visa applications are a serious risk too; our guide to [flight reservations for visas](/blog/dummy-ticket-for-visa) covers the legal alternatives.",
         ],
         bullets: [],

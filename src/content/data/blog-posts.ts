@@ -73,7 +73,7 @@ export const blogPosts: PostInput[] = [
       {
         heading: "6. Track prices instead of guessing the best day",
         paragraphs: [
-          "You will often hear that one weekday or a fixed number of weeks before departure is always cheapest. Fares are set by demand and seat availability on each flight, so no single rule holds for every route. A more reliable approach is to start watching prices early and act when a fare looks good for your trip.",
+          "You will often hear that one weekday or a fixed number of weeks before departure is always cheapest. Fares are set by demand and seat availability on each flight, so no single rule holds for every route — our explainer on [how airline pricing works](/blog/how-airline-pricing-works) shows the fare-class system behind those movements. A more reliable approach is to start watching prices early and act when a fare looks good for your trip.",
           "Set price alerts for your route and dates in one or two search tools. Watching the same flights for a while shows you what a normal price looks like, so you can recognise a genuinely good fare. For busy periods such as school holidays and major events, popular flights can sell out, so it rarely pays to wait until the last minute.",
         ],
         bullets: [],
@@ -1002,15 +1002,28 @@ export const blogPosts: PostInput[] = [
     photo: "cheap-flights",
     category: "flights",
     status: "published",
-    lastReviewed: "2026-10-20",
-    title: "How airlines price tickets: airline fare structure explained",
+    lastReviewed: "2026-11-11",
+    title: "How airline ticket pricing works: how airlines set prices",
     description:
-      "How do airlines set prices? Fare classes, demand, competition and timing explained in plain English, and why the same seat costs different amounts.",
+      "How do airline ticket prices work? Fare classes, demand, competition and timing decide what you pay — and why the same seat costs different amounts.",
     headline:
       "How airline ticket pricing works: fare classes, demand and why prices change",
     intro:
       "Airlines price tickets by splitting each cabin into fare classes, each with its own price, its own rules and a limited number of seats. Pricing systems then open and close those classes based on demand, competition, the time left before departure and how many seats remain. That is why two people on the same flight often pay very different amounts, and why a fare you saw this morning can be gone by the afternoon. This guide explains the airline pricing structure in plain terms, why the number moves, and how to use that knowledge when you book.",
     sections: [
+      {
+        heading: "How airline ticket prices work, in 30 seconds",
+        paragraphs: [
+          "Airlines do not price a flight once. They split each cabin into fare classes — groups of seats at different prices with different rules — and software called revenue management constantly opens and closes those groups based on how the flight is selling, how long is left before departure and what competitors charge. When the cheapest group sells out, the price steps up to the next group. That is why the same seat can cost very different amounts on different days, and even at different moments on the same day.",
+        ],
+        bullets: [
+          "Fare classes: each cabin is split into priced groups with different rules, and the cheapest seats sell first",
+          "Demand: fuller flights, holidays and popular days close the cheap groups sooner",
+          "Time to departure: prices usually rise in the final weeks, though booking extremely early is not always cheapest",
+          "Competition: routes with several airlines, especially low-cost ones, tend to cost less",
+          "Route and timing: midweek, early-morning and late-night flights are often cheaper than Friday or Sunday peaks",
+        ],
+      },
       {
         heading: "Airline fare structure: one cabin, many prices",
         paragraphs: [
@@ -1089,6 +1102,11 @@ export const blogPosts: PostInput[] = [
       },
     ],
     faqs: [
+      {
+        question: "How are airline tickets priced?",
+        answer:
+          "Ticket prices are set by fare class and demand, not by distance alone. Airlines divide each cabin into fare classes at different prices, forecast demand for every flight, and adjust how many seats are sold at each price as bookings come in, while matching or undercutting competitors on the same route.",
+      },
       {
         question: "How do airlines set ticket prices?",
         answer:
