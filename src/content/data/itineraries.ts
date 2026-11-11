@@ -472,4 +472,159 @@ export const itineraries: ItineraryInput[] = [
     },
     sources: [SOURCES.rome, SOURCES.italy, SOURCES.trenitalia],
   },
+  {
+    slug: "spain-7-days",
+    destination: "/destinations/spain",
+    name: "Spain in 7 days",
+    status: "published",
+    lastReviewed: "2026-11-11",
+    title: "Spain in 7 days: Madrid, Andalusia and Barcelona",
+    description:
+      "A seven-day Spain itinerary linking Madrid, Córdoba, Seville, Granada and Barcelona by high-speed train, with day plans, timing tips and ways to adapt it.",
+    headline: "Spain in 7 days: an itinerary by high-speed train",
+    intro:
+      "This plan links Spain's two great cities with the classic sights of Andalusia in one week, using high-speed trains between bases so no day is lost to airports. It assumes you arrive in Madrid and leave from Barcelona (or the reverse), stay in three bases — Madrid, Seville or Granada, and Barcelona — and book two things well ahead: the Alhambra in Granada and the Sagrada Família in Barcelona, whose timed tickets sell out.",
+    days: 7,
+    bestFor: ["First visits", "Rail travel", "History and food"],
+    plan: [
+      {
+        title: "Arrive in Madrid: the old centre",
+        morning:
+          "Arrive and settle into your base in the centre. If you land in the morning, drop your bags and walk the Habsburg-era streets around the Plaza Mayor to get your bearings rather than starting a big sight tired.",
+        afternoon:
+          "See the Royal Palace area and the Almudena Cathedral from outside or inside, then walk through the old centre to the Puerta del Sol and the San Miguel market hall for a first taste of Spanish food culture.",
+        evening:
+          "Graze your way through the tapas bars of La Latina, eating on local time from around 9pm. Keep the first night simple; the trip gets busier from here.",
+        tip: "Stay near Sol, the Gran Vía or the Art Walk so most of Madrid, and Atocha station for your onward train, stay within walking or a short metro distance.",
+      },
+      {
+        title: "Madrid: art and Retiro Park",
+        morning:
+          "Choose one great museum and do it properly at opening time: the Prado for classical painting, or the Reina Sofía for modern art and Guernica. Book timed entry where it is offered.",
+        afternoon:
+          "Walk up the Art Walk to Retiro Park for a slow afternoon: the boating lake, the Crystal Palace and shaded avenues. Cross to Malasaña or Chueca afterwards for cafés and small shops.",
+        evening:
+          "Have a long, late lunch or an evening of tapas in the neighbourhood you liked most, and get an early night before tomorrow's train south.",
+      },
+      {
+        title: "Train to Córdoba, evening in Seville",
+        morning:
+          "Take a morning high-speed train from Madrid Atocha towards Andalusia and break the journey in Córdoba. Leave luggage at the station or your stop-off point and walk into the old town.",
+        afternoon:
+          "Visit the Mezquita, Córdoba's vast mosque-cathedral, then wander the lanes and courtyards of the old Jewish quarter around it. Allow a couple of hours rather than rushing the building.",
+        evening:
+          "Continue by train to Seville, settle into your base in or near the old town, and take a first evening walk past the illuminated cathedral and through the Santa Cruz lanes.",
+        tip: "Splitting the Madrid–Seville journey in Córdoba turns a transfer day into one of the trip's highlights, and both legs are straightforward high-speed trains.",
+      },
+      {
+        title: "Seville: cathedral, Alcázar and the river",
+        morning:
+          "Start with Seville Cathedral and its Giralda tower early in the day, then cross to the Real Alcázar, the royal palace of gardens and tiled halls next door. Book both ahead in busy seasons.",
+        afternoon:
+          "Rest through the hottest part of the day as locals do, then walk to the Plaza de España and the María Luisa Park in the late afternoon, when the light on the tiles is at its best.",
+        evening:
+          "Cross the river to Triana for dinner among the tile workshops and riverside bars, or catch a flamenco performance in one of the small traditional venues.",
+      },
+      {
+        title: "Granada and the Alhambra",
+        morning:
+          "Travel from Seville to Granada by train or bus in the morning and check in near the centre or the Albaicín. If your Alhambra slot is today, head up the hill with time to spare for entry checks.",
+        afternoon:
+          "Visit the Alhambra: the Nasrid Palaces at your timed slot, plus the Generalife gardens and the Alcazaba fortress. It is a large site on a hill, so wear comfortable shoes and carry water.",
+        evening:
+          "Walk the Albaicín's whitewashed lanes to the Mirador de San Nicolás for the classic sunset view back across to the Alhambra, and have dinner in the old town.",
+        tip: "Your Alhambra ticket names an entry time for the Nasrid Palaces specifically. Plan the rest of the site around that slot, and book the ticket as soon as your dates are fixed.",
+      },
+      {
+        title: "Granada to Barcelona",
+        morning:
+          "Use the morning for anything missed: Granada Cathedral and the Royal Chapel, or a slower start in the Albaicín if yesterday was full. Check out and head for the station or airport.",
+        afternoon:
+          "Travel to Barcelona. The high-speed train takes most of the afternoon; a short flight is the alternative. Either way, treat today as a travel day and arrive without fixed bookings.",
+        evening:
+          "Settle into your Barcelona base, ideally in the Eixample, and take an evening walk along Passeig de Gràcia to see the Gaudí houses lit up, with a late dinner nearby.",
+      },
+      {
+        title: "Barcelona: Gaudí and the old town",
+        morning:
+          "Visit the Sagrada Família at your booked morning slot, when the stained-glass light is strongest, then walk or take the metro up to Park Güell for its mosaic terraces and views over the city.",
+        afternoon:
+          "Come back down into the old town: the cathedral and Gothic Quarter lanes, then the Picasso Museum and Santa Maria del Mar in El Born. Finish along the waterfront in Barceloneta if the weather is kind.",
+        evening:
+          "End the week with dinner in El Born or the Eixample, and a final walk past the illuminated Casa Batlló before tomorrow's departure.",
+        tip: "If your flight home is early, swap today's order: old town in the morning, Gaudí sights in the afternoon, and keep the evening free for packing.",
+      },
+    ],
+    adjustments: [
+      {
+        title: "Slower pace: drop a base",
+        detail:
+          "If three bases in seven days sounds like too much moving, choose two: Madrid and Barcelona with a Seville or Granada day trip by train, or Madrid plus Andalusia only, saving Barcelona for another trip. The route works in pieces; nothing about it has to be done all at once.",
+      },
+      {
+        title: "With ten days",
+        detail:
+          "Add a second night in Granada to see the Alhambra without travel pressure, a night in Córdoba instead of a stop-off, or two days in Valencia between Andalusia and Barcelona for the City of Arts and Sciences and the old town.",
+      },
+      {
+        title: "Travelling with children",
+        detail:
+          "Keep the same route but soften the days: Retiro Park's boating lake in Madrid, the Plaza de España's rowing boats in Seville and Barcelona's beaches and aquarium give children space to run, and the train legs double as rest time.",
+      },
+      {
+        title: "In high summer",
+        detail:
+          "Start sightseeing at opening time, rest indoors or at your hotel through the early afternoon in Madrid and Andalusia, and shift walks and viewpoints to the evening. Carry water everywhere and book accommodation with air conditioning.",
+      },
+    ],
+    practicalNotes: [
+      {
+        title: "What to book before you go",
+        detail:
+          "Book Alhambra tickets (including the Nasrid Palaces slot) and Sagrada Família tickets as soon as your dates are fixed, through their official websites; both sell out. Book high-speed trains early too, as the cheapest fares on Renfe and the other operators go first, and reserve Seville Cathedral and Alcázar entry in busy seasons.",
+      },
+      {
+        title: "Where to stay for this itinerary",
+        detail:
+          "Stay in central Madrid near Sol, the Gran Vía or Atocha for an easy start to the Córdoba train; in Seville's old town or Santa Cruz for walking to everything; in Granada's centre or lower Albaicín for the Alhambra buses; and in Barcelona's Eixample, between the old town and the Sagrada Família.",
+      },
+      {
+        title: "Getting between stops",
+        detail:
+          "All the long legs are high-speed or fast regional trains booked through Renfe or the operating company; check current timetables there rather than relying on this plan. Arrive at Spanish stations with time for platform and luggage security checks, which are airport-style on high-speed services.",
+      },
+      {
+        title: "Eating and daily rhythm",
+        detail:
+          "Plan around Spanish hours: breakfast is light, lunch around 2pm is often the main meal, and dinner rarely starts before 9pm. Attractions are quieter early and late, and a midday rest in summer is a strategy, not a waste of the day.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Is seven days enough for Spain?",
+        answer:
+          "Seven days is enough for a satisfying first route, such as this one through Madrid, Andalusia and Barcelona, as long as you accept you are sampling regions rather than exhausting them. Spain is a large country; the Balearic and Canary Islands, the north coast and Valencia each deserve their own trip or a longer version of this one.",
+      },
+      {
+        question: "Do I need to book the Alhambra in advance?",
+        answer:
+          "Yes, and as early as you can. Entry is controlled by timed tickets that include a specific slot for the Nasrid Palaces, and in busy seasons they sell out days or weeks ahead. Book only through the official Alhambra website, and be wary of third-party sellers charging large markups for the same tickets.",
+      },
+      {
+        question: "Is it better to travel between Spanish cities by train or plane?",
+        answer:
+          "For this itinerary, the train wins on most legs: Madrid to Córdoba and Seville, and Seville to Granada, are simple station-to-station journeys with no airport transfers. Granada to Barcelona is the one long leg where a short flight can save several hours, so compare both for your date and choose based on total door-to-door time.",
+      },
+      {
+        question: "When is the best time to do this itinerary?",
+        answer:
+          "Spring (March to May) and autumn (September to October) suit this route best, with comfortable temperatures in all three regions. In high summer, Andalusia and Madrid are very hot, so start days early and rest at midday; in winter the route still works well, with quieter sights and mild days in the south.",
+      },
+    ],
+    related: {
+      itineraries: ["lisbon-3-days", "paris-3-days"],
+      guides: ["how-many-days-for-a-trip", "how-to-plan-a-trip"],
+    },
+    sources: [SOURCES.spain, SOURCES.renfe, SOURCES.ukAdvice("spain", "Spain")],
+  },
 ];
