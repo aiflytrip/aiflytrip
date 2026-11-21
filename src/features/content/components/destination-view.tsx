@@ -12,6 +12,7 @@ import {
 } from "@/content/registry";
 import { destinationPhoto, photoKey } from "@/content/data/photos";
 import { type Destination } from "@/content/schema";
+import { AffiliateModule } from "@/features/affiliates/components/affiliate-module";
 import {
   BulletList,
   ContentSection,
@@ -260,6 +261,9 @@ export function DestinationView({ page }: { page: Entry<Destination> }) {
         title={t.page.guides}
         links={guideLinks(page.related.guides, page.locale)}
       />
+
+      {/* Affiliate links are configured for the English site only. */}
+      {page.locale === "en" ? <AffiliateModule slug={page.slug} /> : null}
 
       <SourcesList
         sources={page.sources}

@@ -10,6 +10,7 @@ import {
   type Entry,
 } from "@/content/registry";
 import { type Itinerary } from "@/content/schema";
+import { AffiliateModule } from "@/features/affiliates/components/affiliate-module";
 import {
   ContentSection,
   FaqList,
@@ -168,6 +169,8 @@ export function ItineraryView({ page }: { page: Entry<Itinerary> }) {
         title={t.page.guides}
         links={guideLinks(page.related.guides, page.locale)}
       />
+      {/* Affiliate links are configured for the English site only. */}
+      {page.locale === "en" ? <AffiliateModule slug={page.slug} /> : null}
       <SourcesList
         sources={page.sources}
         lastReviewed={page.lastReviewed}

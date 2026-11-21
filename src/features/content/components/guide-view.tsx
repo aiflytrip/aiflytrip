@@ -4,6 +4,7 @@ import { Container } from "@/components/ui/container";
 import { blogPhoto } from "@/content/data/photos";
 import { isIndexable, publishedGuides, type Entry } from "@/content/registry";
 import { type Guide } from "@/content/schema";
+import { AffiliateModule } from "@/features/affiliates/components/affiliate-module";
 import {
   BulletList,
   ContentSection,
@@ -165,6 +166,8 @@ export function GuideView({ page }: { page: Entry<Guide> }) {
         title={t.article.destinations}
         links={destinationLinks(page.related.destinations)}
       />
+      {/* Affiliate links are configured for the English site only. */}
+      {page.locale === "en" ? <AffiliateModule slug={page.slug} /> : null}
       <SourcesList
         sources={page.sources}
         lastReviewed={page.lastReviewed}
