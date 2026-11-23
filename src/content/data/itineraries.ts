@@ -123,7 +123,7 @@ export const itineraries: ItineraryInput[] = [
     name: "Tokyo in 5 days",
     status: "published",
     lastReviewed: "2026-10-02",
-    title: "Tokyo in 5 days: neighbourhoods and a day trip",
+    title: "5-Day Tokyo Itinerary: Neighbourhoods + Day Trip",
     description:
       "A five-day Tokyo itinerary that groups the city by neighbourhood, mixes busy districts with quiet ones and includes a day trip to Kamakura or Hakone.",
     headline: "Tokyo in 5 days: an itinerary by neighbourhood",
@@ -356,7 +356,7 @@ export const itineraries: ItineraryInput[] = [
     name: "Rome in 3 days",
     status: "published",
     lastReviewed: "2026-10-11",
-    title: "Rome in 3 days: ancient sites, the Vatican and more",
+    title: "3-Day Rome Itinerary: Ancient Rome & the Vatican",
     description:
       "A realistic three-day Rome itinerary for first-time visitors: ancient Rome, the Vatican and the historic centre, grouped by area, with booking and pacing tips.",
     headline: "Rome in 3 days: an itinerary for first-time visitors",
