@@ -248,9 +248,9 @@ export const itineraries: ItineraryInput[] = [
     name: "Lisbon in 3 days",
     status: "published",
     lastReviewed: "2026-10-02",
-    title: "Lisbon in 3 days: neighbourhoods and a Sintra day",
+    title: "3-Day Lisbon Itinerary: Day-by-Day Plan + Sintra",
     description:
-      "A three-day Lisbon itinerary covering Alfama, Baixa, Chiado and Belém, plus a day trip to Sintra, with tips for the hills, trams and timing.",
+      "Day-by-day 3-day Lisbon itinerary: Alfama and São Jorge Castle, Belém and its custard tarts, plus a full day in Sintra — with hill-saving routes and tram tips.",
     headline: "Lisbon in 3 days: an itinerary with a Sintra day trip",
     intro:
       "This three-day plan covers Lisbon's historic neighbourhoods, the riverside monuments of Belém and a full day in Sintra. It is designed around Lisbon's hills: mornings start high and routes generally head downhill, with trams and funiculars for the steepest climbs.",
