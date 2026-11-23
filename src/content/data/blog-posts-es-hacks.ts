@@ -115,6 +115,7 @@ export const spanishHackPosts: PostInput[] = [
     related: {
       guides: [
         "como-encontrar-vuelos-baratos",
+        "cuando-reservar-vuelos",
         "que-llevar-en-el-equipaje-de-mano",
         "ejemplo-de-itinerario-de-viaje",
       ],
@@ -233,6 +234,7 @@ export const spanishHackPosts: PostInput[] = [
       guides: [
         "perder-un-vuelo-de-conexion",
         "vuelos-con-billetes-separados",
+        "que-hacer-si-pierden-tu-maleta",
         "seguro-de-viaje-que-cubre",
       ],
     },

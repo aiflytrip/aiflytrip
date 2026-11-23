@@ -405,6 +405,7 @@ export const spanishPlanningPosts: PostInput[] = [
       destinations: [],
       itineraries: [],
       guides: [
+        "validez-del-pasaporte-para-viajar",
         "reserva-de-vuelo-para-visado",
         "billete-de-salida-del-pais",
         "como-planificar-un-viaje",

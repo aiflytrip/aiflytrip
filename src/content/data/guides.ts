@@ -376,6 +376,7 @@ export const guides: GuideInput[] = [
         "/destinations/italy",
       ],
       guides: [
+        "passport-validity-rules",
         "dummy-ticket-for-visa",
         "proof-of-onward-travel",
         "how-to-plan-a-trip",

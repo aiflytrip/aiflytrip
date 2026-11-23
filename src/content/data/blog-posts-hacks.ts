@@ -113,6 +113,7 @@ export const hackPosts: PostInput[] = [
     related: {
       guides: [
         "how-to-find-cheap-flights",
+        "best-time-to-book-flights",
         "carry-on-packing-list",
         "how-to-build-a-travel-itinerary",
       ],
@@ -228,6 +229,7 @@ export const hackPosts: PostInput[] = [
       guides: [
         "missed-connecting-flight",
         "self-transfer-flights",
+        "lost-luggage-what-to-do",
         "travel-insurance-basics",
       ],
     },

@@ -103,7 +103,11 @@ export const hackPostsTwo: PostInput[] = [
       },
     ],
     related: {
-      guides: ["travel-hacks-that-work", "carry-on-packing-list"],
+      guides: [
+        "travel-hacks-that-work",
+        "travel-scams-to-avoid",
+        "carry-on-packing-list",
+      ],
     },
     sources: [SOURCES.euRoaming, SOURCES.fccRoaming, SOURCES.fccCyberTravel],
   },

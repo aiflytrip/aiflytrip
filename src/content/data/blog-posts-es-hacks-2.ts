@@ -107,6 +107,7 @@ export const spanishHackPostsTwo: PostInput[] = [
     related: {
       guides: [
         "trucos-de-viaje-que-funcionan",
+        "estafas-de-viaje-comunes",
         "que-llevar-en-el-equipaje-de-mano",
       ],
     },
