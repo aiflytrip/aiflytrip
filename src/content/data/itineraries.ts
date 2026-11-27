@@ -113,7 +113,11 @@ export const itineraries: ItineraryInput[] = [
     ],
     related: {
       itineraries: ["tokyo-5-days", "lisbon-3-days"],
-      guides: ["how-many-days-for-a-trip", "how-to-plan-a-trip"],
+      guides: [
+        "how-many-days-for-a-trip",
+        "how-to-plan-a-trip",
+        "how-to-build-a-travel-itinerary",
+      ],
     },
     sources: [SOURCES.paris, SOURCES.ratp],
   },
@@ -238,7 +242,11 @@ export const itineraries: ItineraryInput[] = [
     ],
     related: {
       itineraries: ["paris-3-days", "lisbon-3-days"],
-      guides: ["how-many-days-for-a-trip", "how-to-plan-a-trip"],
+      guides: [
+        "how-many-days-for-a-trip",
+        "how-to-plan-a-trip",
+        "how-to-build-a-travel-itinerary",
+      ],
     },
     sources: [SOURCES.tokyo, SOURCES.japan],
   },

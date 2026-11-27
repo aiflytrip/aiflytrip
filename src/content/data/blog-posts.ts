@@ -372,13 +372,13 @@ export const blogPosts: PostInput[] = [
     photo: "itinerary",
     category: "itineraries",
     status: "published",
-    lastReviewed: "2026-10-21",
-    title: "Travel itinerary example and free template: how to make one",
+    lastReviewed: "2026-11-27",
+    title: "How to make a travel itinerary: step by step",
     description:
-      "See a complete 3-day travel itinerary example, copy our free day-by-day template, then learn how to make your own itinerary step by step.",
-    headline: "Travel itinerary example and template: how to make an itinerary",
+      "Learn how to make a travel itinerary: choose anchors, group days by area, allow travel time, and build yours with our free template and example.",
+    headline: "How to make a travel itinerary, step by step",
     intro:
-      "Below is a complete sample travel itinerary for three days, followed by a free template you can copy and the steps we used to build it. A good itinerary is less about fitting everything in and more about making each day work: realistic travel times, a sensible order and room to breathe.",
+      "Making a travel itinerary means turning a list of places into days that actually work. The method in this guide is the one behind every itinerary on this site: choose a few anchors, group each day by area, count travel time honestly and leave buffers. Below are the steps in full, a complete three-day example to copy the shape from, and a free template you can fill in for your own trip.",
     sections: [
       {
         heading: "Travel itinerary example: 3 days in Lisbon",
@@ -526,6 +526,11 @@ export const blogPosts: PostInput[] = [
           "What is the difference between a travel itinerary and a flight itinerary?",
         answer:
           "A travel itinerary is your own day-by-day plan for the whole trip. A flight itinerary lists only your flights, with their dates and times. It can be a plan you wrote before booking, or the document an airline sends after you book, which adds a booking reference and ticket number.",
+      },
+      {
+        question: "How do I make a travel itinerary from scratch?",
+        answer:
+          "Start with the fixed points: your dates, where you will sleep each night and the two or three things you most want to see. Group everything else by area, one or two neighbourhoods a day, allow more travel time than the map suggests, and write each day as morning, afternoon and evening with a backup idea.",
       },
       {
         question: "Can an AI planner build my itinerary?",
