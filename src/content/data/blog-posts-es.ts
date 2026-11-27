@@ -287,13 +287,13 @@ export const spanishPosts: PostInput[] = [
     photo: "itinerary",
     category: "flights",
     status: "published",
-    lastReviewed: "2026-10-21",
-    title: "Ejemplo de itinerario de vuelo: qué es y cómo leerlo",
+    lastReviewed: "2026-11-27",
+    title: "Qué es un itinerario de vuelo y para qué sirve",
     description:
-      "Ejemplos de itinerario de vuelo de ida y vuelta y con escala, qué significa cada línea y en qué se diferencia del billete electrónico y la tarjeta de embarque.",
-    headline: "Ejemplo de itinerario de vuelo: qué es y cómo leer cada línea",
+      "Qué es un itinerario de vuelo y para qué sirve: la definición, ejemplos de ida y vuelta y con escala, y cómo leer cada línea de tu reserva.",
+    headline: "Qué es un itinerario de vuelo, para qué sirve y cómo leerlo",
     intro:
-      "Un itinerario de vuelo es la lista de vuelos que forman tu viaje: desde dónde y hacia dónde vuelas, en qué fechas y a qué horas. Abajo tienes dos ejemplos de itinerario de vuelo, uno de ida y vuelta y otro con escala, seguidos de lo que significa cada línea. La palabra itinerario se usa además para dos cosas distintas, un plan que haces tú y un documento que te envía la aerolínea al reservar, y confundirlas causa problemas reales en el mostrador de facturación y en las solicitudes de visado.",
+      "Un itinerario de vuelo es la lista de los vuelos que forman un viaje: desde dónde y hacia dónde vuelas, en qué fechas y a qué horas y, si ya está reservado, con qué localizador. Sirve para comprobar tu reserva antes de volar, para facturar y, cuando viajas solo con billete de ida, para demostrar tu viaje en un control de fronteras o en una solicitud de visado. La palabra se usa para dos cosas distintas: el plan que haces tú antes de reservar y el documento que te envía la aerolínea al reservar, y confundirlas causa problemas reales en el mostrador de facturación y en las solicitudes de visado. Abajo tienes dos ejemplos de itinerario de vuelo, uno de ida y vuelta y otro con escala, seguidos de lo que significa cada línea.",
     sections: [
       {
         heading: "Ejemplo de itinerario de vuelo de ida y vuelta",
