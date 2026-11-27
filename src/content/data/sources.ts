@@ -286,6 +286,11 @@ export const SOURCES = {
     publisher: "EUR-Lex (Official Journal of the EU)",
     url: "https://eur-lex.europa.eu/eli/reg/2008/1008/oj",
   },
+  googleFlightsBags: {
+    label: "Filter flight prices by bag fees",
+    publisher: "Google Flights Help",
+    url: "https://support.google.com/travel/answer/9074247",
+  },
   ukCaaDelays: {
     label: "Flight delays and cancellations: your rights",
     publisher: "UK Civil Aviation Authority",
