@@ -541,6 +541,7 @@ export const blogPosts: PostInput[] = [
       ],
       itineraries: ["paris-3-days", "tokyo-5-days", "lisbon-3-days"],
       guides: [
+        "travel-itinerary-examples",
         "how-to-plan-a-trip",
         "how-many-days-for-a-trip",
         "what-is-a-flight-itinerary",
@@ -553,6 +554,141 @@ export const blogPosts: PostInput[] = [
       SOURCES.euAirRights,
       SOURCES.iataTravelers,
     ],
+  },
+  {
+    slug: "travel-itinerary-examples",
+    photo: "itinerary",
+    category: "itineraries",
+    status: "published",
+    publishAt: "2026-11-27",
+    lastReviewed: "2026-11-27",
+    title: "Travel itinerary examples: two trips in full",
+    description:
+      "Two complete travel itinerary examples in full: three days in Lisbon and three days in Rome, day by day, plus what each part of an itinerary is for.",
+    headline: "Travel itinerary examples: Lisbon and Rome in full, day by day",
+    intro:
+      "If you want to see what a finished itinerary actually looks like, this page shows two complete ones. Below are our three-day itineraries for Lisbon and Rome, reproduced in full, day by day, followed by a breakdown of the parts every good itinerary is made from. Copy the structure for your own trip, or use the examples to judge the plans you find elsewhere.",
+    sections: [
+      {
+        heading: "Example 1: three days in Lisbon, in full",
+        paragraphs: [
+          "This is our [Lisbon in 3 days itinerary](/itineraries/lisbon-3-days), reproduced in full. It is a first-timer's city break built around Lisbon's hills: each day sticks to one or two areas, mornings start high and routes run downhill, and day three is a day trip to Sintra. Read it as a worked example of the format, not just as a Lisbon plan: the same shape works for any city.",
+        ],
+        bullets: [
+          "Day 1, morning — Alfama, the castle and downtown: Take a taxi or tram up to São Jorge Castle for views over the city, then wander down through the lanes of Alfama.",
+          "Day 1, afternoon: Continue downhill to Baixa and the riverside Praça do Comércio, then walk up to Chiado for its cafés and bookshops.",
+          "Day 1, evening: Watch the sunset from a miradouro and have dinner in Alfama, where some restaurants host fado performances.",
+          "Day 1 tip: Starting at the top of the hill and walking down saves a lot of energy.",
+          "Day 2, morning — Belém and the riverside: Head west to Belém to visit the Jerónimos Monastery, then try the custard tarts the district is famous for.",
+          "Day 2, afternoon: Walk along the river to the Belém Tower and the Monument to the Discoveries, or visit one of the area's museums.",
+          "Day 2, evening: Stop at LX Factory on the way back for shops and dinner, or finish in Bairro Alto, which comes alive at night.",
+          "Day 3, morning — Day trip to Sintra: Take an early train to Sintra and start with the palace you most want to see, before the busiest hours.",
+          "Day 3, afternoon: Visit a second site, such as the Moorish Castle or a garden estate, and explore the historic village centre.",
+          "Day 3, evening: Return to Lisbon by train and have a relaxed dinner near your accommodation.",
+          "Day 3 tip: Sintra's sites are spread across steep hills; book the palaces you care about in advance and plan transport between them.",
+        ],
+      },
+      {
+        heading: "Example 2: three days in Rome, in full",
+        paragraphs: [
+          "The second example is our [Rome in 3 days itinerary](/itineraries/rome-3-days), also in full. Rome shows a different version of the same structure: each day has one big visit that needs booking — the Colosseum, the Vatican Museums, the Borghese Gallery — and the rest of the day is left deliberately loose around it.",
+          "Both examples leave out the parts that would date quickly: exact prices, opening hours and timetables. Check those on official websites when you adapt an example, and use the full itinerary pages for where to stay, what to book ahead and how to adjust each plan for children, a slower pace or an extra day.",
+        ],
+        bullets: [
+          "Day 1, morning — Ancient Rome and Monti: Start with the Colosseum on a timed ticket, then continue into the Roman Forum and up the Palatine Hill, which are next door and usually covered by the same ticket. Allow most of the morning; the Forum is larger than it looks.",
+          "Day 1, afternoon: Walk up to the Capitoline Hill for the view back over the Forum, and visit the Capitoline Museums if you want more ancient sculpture. Otherwise head into the Monti neighbourhood for a late lunch and its small shops.",
+          "Day 1, evening: Stay in Monti for dinner, then walk back past the Colosseum once it is lit up and the crowds have thinned.",
+          "Day 1 tip: There is very little shade in the Forum. In warm months take the earliest entry you can, and carry water and a hat.",
+          "Day 2, morning — The Vatican and Trastevere: Visit the Vatican Museums with a pre-booked entry time. The route ends in the Sistine Chapel, so pace yourself through the earlier galleries rather than arriving tired.",
+          "Day 2, afternoon: Go on to St Peter's Basilica and its square. Entry involves a security queue, and there is a dress code, so cover shoulders and knees. Afterwards, walk along the river past Castel Sant'Angelo.",
+          "Day 2, evening: Cross to Trastevere, a short walk or bus ride south, for an evening among its lanes and trattorias. It is at its liveliest after dark.",
+          "Day 2 tip: Book the Vatican Museums well ahead for busy seasons, and check which days they are open before planning the rest of your trip around this day.",
+          "Day 3, morning — The historic centre and Villa Borghese: See the Trevi Fountain early, before the crowds build, then walk to the Pantheon and on to Piazza Navona. These are close together, and the streets between them are part of the visit.",
+          "Day 3, afternoon: Continue to the Spanish Steps and up into the Villa Borghese park. If you have reserved a slot, visit the Borghese Gallery; if not, enjoy the gardens and the view over the city from the Pincio terrace.",
+          "Day 3, evening: Come back down for a last evening stroll through the centre, with dinner around Campo de' Fiori or the old Jewish quarter.",
+          "Day 3 tip: The Borghese Gallery admits visitors by reservation for a fixed time slot, so book it first and build the day around it.",
+        ],
+      },
+      {
+        heading: "The anatomy of an itinerary: what each part is for",
+        paragraphs: [
+          "Strip the place names away and both examples are built from the same parts. Once you can see the parts, you can judge any itinerary example you find — and assemble your own.",
+          "Notice what is missing: minute-by-minute times. Apart from booked entry slots, the examples work in parts of the day, which is as precise as a plan can honestly be before you know the weather, the queues and your own energy.",
+        ],
+        bullets: [
+          "A day title that names the area or theme: “Belém and the riverside”, “The Vatican and Trastevere”. If a day has no title, it probably has no focus.",
+          "A morning anchor: the day's main visit, usually the one that needs a timed ticket or an early start to beat the crowds.",
+          "An afternoon in the same area: a second, more flexible block near the anchor, so the day does not waste time crossing the city.",
+          "A light evening: dinner in a named neighbourhood and one low-effort pleasure, like a viewpoint at sunset, rather than another ticketed visit.",
+          "A tip that carries local knowledge: start at the top of Lisbon's hills and walk down; take the earliest Forum entry in summer.",
+          "Adjustments: ready-made swaps for a slower pace, children, bad weather or an extra day, so the plan bends instead of breaking.",
+          "Practical notes behind the plan: where to stay for this route, what to book before you go and how to get between stops.",
+        ],
+      },
+      {
+        heading: "A travel itinerary is not a flight itinerary",
+        paragraphs: [
+          "One search brings very different people to pages like this. If you arrived looking for a flight itinerary, you may want the document rather than a day-by-day plan: the record of flights you intend to take or have booked, with dates, flight numbers and, once booked, a booking reference. Airlines and visa officers ask for that document; nobody asks them for your afternoon plans.",
+          "Our guide to [what a flight itinerary is](/blog/what-is-a-flight-itinerary) explains that document and when you need one, and [proof of onward travel](/blog/proof-of-onward-travel) covers the related requirement for a ticket out of the country. The examples on this page are the other kind: travel itineraries, the plan for what you will do once you land.",
+        ],
+        bullets: [],
+      },
+      {
+        heading: "Copy the structure, then make it yours",
+        paragraphs: [
+          "To use an example well, copy its structure rather than its contents. Keep the shape — one area a day, a booked anchor in the morning, a flexible afternoon, a light evening — and swap in your own destination's neighbourhoods and sights. Our step-by-step guide to [how to make a travel itinerary](/blog/how-to-build-a-travel-itinerary) walks through that process, with a blank template you can fill in.",
+          "If you would rather start from a draft for your own dates and destination, the free [AI trip planner](/travel-planner) builds a day-by-day plan in this same format, which you can then adjust. There are more worked examples on the site: [Paris in 3 days](/itineraries/paris-3-days), [Tokyo in 5 days](/itineraries/tokyo-5-days) and a full week in our [Spain in 7 days itinerary](/itineraries/spain-7-days), and the [itineraries hub](/itineraries) collects them all.",
+        ],
+        bullets: [],
+      },
+    ],
+    faqs: [
+      {
+        question: "What is an itinerary example?",
+        answer:
+          "An itinerary example is a complete sample plan for a real trip, set out day by day. It shows the order of places, what happens in the morning, afternoon and evening, how you get around and what needs booking, so you can copy its structure for your own trip instead of starting from a blank page.",
+      },
+      {
+        question: "Is a travel itinerary the same as a flight itinerary?",
+        answer:
+          "No. A travel itinerary is your day-by-day plan for the whole trip. A flight itinerary is a document listing only your flights, with their dates and times; after booking it also carries your booking reference. Airlines and visa applications ask for the flight document, while the travel plan is for you.",
+      },
+      {
+        question: "Can I copy one of these examples for my own trip?",
+        answer:
+          "Yes. Copy the structure freely: one area per day, a main visit in the morning, a flexible afternoon and a light evening. Swap in your own sights, then check opening days, ticket rules and transport on official websites, because those details change and the examples deliberately leave them out.",
+      },
+      {
+        question: "How much detail should an itinerary include?",
+        answer:
+          "Enough to follow without thinking: where you are staying, the area for each day, a plan for the morning, afternoon and evening, anything booked with its time, and how you will get between places. More than that, such as exact times for unbooked sights, usually survives only until the first queue.",
+      },
+      {
+        question: "How many days should an example itinerary cover?",
+        answer:
+          "Match the example to your trip length. Three days suits a city break, five gives a big city room to breathe, and seven can link several places by train, as in our Spain example. A longer example can be shortened by dropping whole days; a short one stretches by repeating its slowest day.",
+      },
+    ],
+    related: {
+      destinations: [
+        "/destinations/portugal/lisbon",
+        "/destinations/italy/rome",
+        "/destinations/spain",
+      ],
+      itineraries: [
+        "lisbon-3-days",
+        "rome-3-days",
+        "spain-7-days",
+        "paris-3-days",
+        "tokyo-5-days",
+      ],
+      guides: [
+        "how-to-build-a-travel-itinerary",
+        "what-is-a-flight-itinerary",
+        "how-to-plan-a-trip",
+      ],
+    },
+    sources: [SOURCES.lisbon, SOURCES.rome, SOURCES.cp],
   },
   {
     slug: "dummy-ticket-for-visa",
