@@ -250,7 +250,7 @@ export const blogPosts: PostInput[] = [
     photo: "airline-fees",
     category: "flights",
     status: "published",
-    lastReviewed: "2026-10-11",
+    lastReviewed: "2026-11-27",
     title: "Budget airline fees explained: what to check before you book",
     description:
       "A clear guide to budget airline fees: cabin bags, checked luggage, seats, check-in, payment and change fees, and how to compare the real price of a fare.",
@@ -296,6 +296,15 @@ export const blogPosts: PostInput[] = [
         paragraphs: [
           "Look at the final payment screen carefully. Some airlines or agents add fees for certain payment methods, and optional extras such as insurance may be offered along the way; only add what you want.",
           "Basic fares often have strict rules on changes, with fees plus any difference in fare. Name corrections can also cost money, so check the spelling against your passport before paying. If your plans are uncertain, compare the cost of a flexible fare with the risk of paying change fees later.",
+        ],
+        bullets: [],
+      },
+      {
+        heading: "Which airlines and platforms show baggage fees upfront?",
+        paragraphs: [
+          "The most reliable place to see the exact price of a bag before you pay is the airline's own website. When you book direct, a cabin bag or checked bag is an optional extra offered during the booking steps, with its price shown before the payment screen. In the EU this is backed by law: the price displayed must include all unavoidable taxes and charges, and optional price supplements must be communicated clearly at the start of the booking process and accepted on an opt-in basis, so no bag charge should reach checkout without you agreeing to it.",
+          "Among flight search sites, Google Flights goes furthest. Its bags filter re-prices the search results to include a checked bag or a cabin bag, so fares can be compared with bags included. Google displays the baggage information it receives from its partner airlines, and estimated bag fees may be subject to additional taxes, so treat the figure as a guide and confirm the exact price on the airline's website before you book.",
+          "Most other search sites and travel agents still sort results by the base fare, which usually covers only a small personal item. The bag price appears later, when you click through to book. That is why a budget fare that looks cheapest in the results can cost more than a standard fare once bags are added, and why the comparison method in the next section matters.",
         ],
         bullets: [],
       },
@@ -347,6 +356,11 @@ export const blogPosts: PostInput[] = [
         answer:
           "In the European Union, the price shown must include all unavoidable taxes, charges and fees, with optional extras offered on an opt-in basis. Rules in other countries differ, so check the final price before paying.",
       },
+      {
+        question: "What platforms show baggage fees upfront?",
+        answer:
+          "Google Flights can include bag fees in the prices it shows: its bags filter re-prices results with a checked or cabin bag added, using the baggage information it receives from its partner airlines. Airline websites show the exact bag price during booking, before you pay. Most other search sites show the base fare first, so check the bag price on the airline's site before comparing fares.",
+      },
     ],
     related: {
       destinations: ["/destinations/portugal", "/destinations/france"],
@@ -362,6 +376,7 @@ export const blogPosts: PostInput[] = [
     },
     sources: [
       SOURCES.eu1008,
+      SOURCES.googleFlightsBags,
       SOURCES.ukCaaBaggage,
       SOURCES.ukHandLuggage,
       SOURCES.tsaWhatCanIBring,
