@@ -383,7 +383,7 @@ export const blogPosts: PostInput[] = [
       {
         heading: "Travel itinerary example: 3 days in Lisbon",
         paragraphs: [
-          "This sample itinerary is for a three-day city break with a morning arrival and an evening departure. It has two anchors, the castle and a day trip to Sintra, and every day stays in one or two areas. Copy its shape, not its exact times, and check opening days and ticket rules on official websites before fixing your own.",
+          "This sample itinerary is for a three-day city break with a morning arrival and an evening departure. It has two anchors, the castle and a day trip to Sintra, and every day stays in one or two areas. Copy its shape, not its exact times, and check opening days and ticket rules on official websites before fixing your own. For complete itineraries shown in full rather than summarised, see our [travel itinerary examples](/blog/travel-itinerary-examples), which reproduce two whole trips day by day.",
         ],
         bullets: [
           "Day 1, arrival: land in the morning and drop bags at a hotel in Baixa. Afternoon: an easy walk through Baixa's flat streets to the riverside square, then up to Chiado. Evening: dinner in Chiado or Bairro Alto. Getting around: on foot",
@@ -541,6 +541,7 @@ export const blogPosts: PostInput[] = [
       ],
       itineraries: ["paris-3-days", "tokyo-5-days", "lisbon-3-days"],
       guides: [
+        "travel-itinerary-examples",
         "how-to-plan-a-trip",
         "how-many-days-for-a-trip",
         "what-is-a-flight-itinerary",
