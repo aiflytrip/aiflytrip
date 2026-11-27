@@ -379,6 +379,16 @@ export const spanishPosts: PostInput[] = [
     ],
     faqs: [
       {
+        question: "¿Qué es un itinerario de vuelo?",
+        answer:
+          "Es la lista de los vuelos que forman un viaje, con los aeropuertos de salida y llegada, las fechas y las horas de cada vuelo. Si ya has reservado, el itinerario que envía la aerolínea incluye además tu nombre, el localizador y normalmente el número de billete; antes de reservar, es solo el plan de los vuelos previstos.",
+      },
+      {
+        question: "¿Para qué sirve un itinerario de vuelo?",
+        answer:
+          "Sirve para comprobar que los datos de tu reserva son correctos, para facturar y, en algunos casos, como prueba de tu viaje: las aerolíneas, los controles de fronteras y los consulados pueden pedirlo, sobre todo si viajas solo con billete de ida o solicitas un visado.",
+      },
+      {
         question: "¿Es lo mismo un itinerario de vuelo que un billete?",
         answer:
           "No siempre. Un itinerario escrito antes de reservar es solo un plan. El recibo que envía la aerolínea después de pagar incluye un localizador y un número de billete, y esa versión sí sirve como prueba de tu billete.",
