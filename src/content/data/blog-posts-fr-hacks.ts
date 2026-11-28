@@ -21,7 +21,7 @@ export const frenchHackPosts: PostInput[] = [
     status: "published",
     publishAt: "2026-11-09",
     lastReviewed: "2026-11-09",
-    title: "Astuces de voyage qui marchent vraiment (et les autres)",
+    title: "Astuces de voyage qui marchent (et les autres)",
     description:
       "Des astuces de voyage concrètes pour payer moins cher l'avion, voyager léger, passer l'aéroport sans stress et mieux s'organiser, et les fausses bonnes idées.",
     headline: "Astuces de voyage qui marchent vraiment",
@@ -131,7 +131,7 @@ export const frenchHackPosts: PostInput[] = [
     status: "published",
     publishAt: "2026-11-09",
     lastReviewed: "2026-11-09",
-    title: "Vol retardé ou annulé : vos droits et comment réclamer",
+    title: "Vol retardé ou annulé : comment réclamer",
     description:
       "Que faire si votre vol est retardé ou annulé : prise en charge à l'aéroport, remboursement ou réacheminement, indemnisation dans l'UE et démarches à suivre.",
     headline: "Vol retardé ou annulé : vos droits et comment réclamer",
