@@ -134,7 +134,7 @@ export const spanishPlacePosts: PostInput[] = [
     photo: "jr-pass",
     category: "practical",
     status: "published",
-    publishAt: "2026-12-01",
+    publishAt: "2026-11-27",
     lastReviewed: "2026-11-08",
     title: "Japan Rail Pass: ¿merece la pena para tu viaje?",
     description:
@@ -483,7 +483,7 @@ export const spanishPlacePosts: PostInput[] = [
     photo: "holiday-travel",
     category: "flights",
     status: "published",
-    publishAt: "2026-12-22",
+    publishAt: "2026-11-27",
     lastReviewed: "2026-11-08",
     title: "Viajar en Navidad y Año Nuevo: consejos prácticos",
     description:
