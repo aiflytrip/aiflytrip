@@ -18,7 +18,7 @@ export const spanishItineraries: ItineraryInput[] = [
     name: "París en 3 días",
     status: "published",
     lastReviewed: "2026-11-09",
-    title: "París en 3 días: itinerario para una primera visita",
+    title: "París en 3 días: primera visita, día a día",
     description:
       "Un itinerario realista de tres días por París para una primera visita, agrupado por barrios, con consejos sobre los museos e ideas para adaptarlo a tu ritmo.",
     headline: "París en 3 días: un itinerario para tu primera visita",
@@ -367,7 +367,7 @@ export const spanishItineraries: ItineraryInput[] = [
     name: "Roma en 3 días",
     status: "published",
     lastReviewed: "2026-11-09",
-    title: "Roma en 3 días: la Roma antigua, el Vaticano y más",
+    title: "Roma en 3 días: la antigua Roma y el Vaticano",
     description:
       "Tres días en Roma para una primera visita: la Roma antigua, el Vaticano y el centro histórico, agrupados por zonas, con consejos sobre reservas y ritmo.",
     headline: "Roma en 3 días: un itinerario para tu primera visita",

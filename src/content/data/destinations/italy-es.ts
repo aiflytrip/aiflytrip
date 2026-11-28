@@ -12,7 +12,7 @@ export const italia: DestinationInput = {
   name: "Italia",
   status: "published",
   lastReviewed: "2026-11-08",
-  title: "Guía para viajar a Italia: regiones, cuándo ir y rutas",
+  title: "Guía de Italia: regiones, cuándo ir y rutas",
   description:
     "Planifica tu viaje a Italia: la mejor época para ir, cuántos días necesitas, la ruta clásica entre Roma, Florencia y Venecia, el tren y consejos prácticos.",
   headline: "Planificar un viaje a Italia",
@@ -199,7 +199,7 @@ export const roma: DestinationInput = {
   name: "Roma",
   status: "published",
   lastReviewed: "2026-11-08",
-  title: "Guía para viajar a Roma: qué ver, zonas y cuándo ir",
+  title: "Guía de Roma: qué ver, zonas y cuándo ir",
   description:
     "Planifica tu viaje a Roma: cuántos días quedarte, cuándo ir, cómo agrupar el Coliseo, el Vaticano y el centro histórico, cómo moverte y consejos.",
   headline: "Planificar un viaje a Roma",

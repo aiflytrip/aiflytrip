@@ -12,7 +12,7 @@ export const portugalEs: DestinationInput = {
   name: "Portugal",
   status: "published",
   lastReviewed: "2026-11-08",
-  title: "Guía para viajar a Portugal: regiones, cuándo ir y rutas",
+  title: "Guía de Portugal: regiones, cuándo ir y rutas",
   description:
     "Planifica tu viaje a Portugal: cuándo ir, cuántos días necesitas, una ruta de Lisboa a Oporto, la costa del Algarve, cómo moverte en tren y consejos.",
   headline: "Planificar un viaje a Portugal",
@@ -194,7 +194,7 @@ export const lisboa: DestinationInput = {
   name: "Lisboa",
   status: "published",
   lastReviewed: "2026-11-08",
-  title: "Guía para viajar a Lisboa: barrios, cuándo ir y excursiones",
+  title: "Guía de Lisboa: barrios, cuándo ir, excursiones",
   description:
     "Planifica tu viaje a Lisboa: qué barrios recorrer, cuántos días quedarte, cuándo ir, tranvías y tarjetas de transporte, y excursiones a Sintra y Cascais.",
   headline: "Planificar un viaje a Lisboa",

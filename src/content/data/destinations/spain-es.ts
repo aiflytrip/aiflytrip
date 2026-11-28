@@ -17,7 +17,7 @@ export const espana: DestinationInput = {
   name: "España",
   status: "published",
   lastReviewed: "2026-11-11",
-  title: "Guía para viajar a España: regiones, cuándo ir y rutas",
+  title: "Guía de España: regiones, cuándo ir y rutas",
   description:
     "Planifica tu viaje a España: cuándo ir, cuántos días necesitas, una ruta Madrid–Barcelona, Andalucía y el norte, trenes de alta velocidad y consejos.",
   headline: "Planificar un viaje a España",
@@ -200,7 +200,7 @@ export const madridEs: DestinationInput = {
   name: "Madrid",
   status: "published",
   lastReviewed: "2026-11-11",
-  title: "Guía para viajar a Madrid: barrios, museos y excursiones",
+  title: "Guía de Madrid: barrios, museos y excursiones",
   description:
     "Planifica tu viaje a Madrid: qué barrios recorrer, cuántos días dedicarle, cuándo ir, el Prado y el metro, y excursiones a Toledo y Segovia.",
   headline: "Planificar un viaje a Madrid",
@@ -382,7 +382,7 @@ export const barcelonaEs: DestinationInput = {
   name: "Barcelona",
   status: "published",
   lastReviewed: "2026-11-11",
-  title: "Guía para viajar a Barcelona: barrios y obras de Gaudí",
+  title: "Guía de Barcelona: barrios y obras de Gaudí",
   description:
     "Planifica tu viaje a Barcelona: los monumentos de Gaudí, el Barrio Gótico y la playa, cuántos días dedicarle, cuándo ir, transporte y excursiones a Montserrat.",
   headline: "Planificar un viaje a Barcelona",

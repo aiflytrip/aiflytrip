@@ -12,7 +12,7 @@ export const francia: DestinationInput = {
   name: "Francia",
   status: "published",
   lastReviewed: "2026-11-08",
-  title: "Guía para viajar a Francia: cuándo ir y cuántos días",
+  title: "Guía de Francia: cuándo ir y cuántos días",
   description:
     "Planifica tu viaje a Francia: la mejor época para ir, cuántos días necesitas, qué regiones visitar, cómo moverte en tren y consejos prácticos.",
   headline: "Planificar un viaje a Francia",
@@ -194,7 +194,7 @@ export const parisEs: DestinationInput = {
   name: "París",
   status: "published",
   lastReviewed: "2026-11-08",
-  title: "Guía para viajar a París: barrios, cuándo ir y consejos",
+  title: "Guía de París: barrios, cuándo ir y consejos",
   description:
     "Planifica tu viaje a París: qué barrios recorrer, cuántos días quedarte, cuándo ir, cómo moverte en metro y consejos prácticos para una primera visita.",
   headline: "Planificar un viaje a París",
