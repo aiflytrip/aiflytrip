@@ -362,7 +362,7 @@ export const decemberPosts: PostInput[] = [
     publishAt: "2026-11-28",
     lastReviewed: "2026-10-03",
     photo: "holiday-travel",
-    title: "Christmas and New Year travel: tips for busy trips",
+    title: "Christmas and New Year travel: busy-season tips",
     description:
       "Practical tips for travelling over Christmas and New Year: booking early, busy airports, winter weather delays, gifts at security and holiday opening hours.",
     headline:

@@ -138,7 +138,7 @@ export const blogPosts: PostInput[] = [
     category: "flights",
     status: "published",
     lastReviewed: "2026-10-03",
-    title: "Cheap flight tips: 12 practical ways to save on airfare",
+    title: "Cheap flight tips: 12 ways to save on airfare",
     description:
       "Twelve practical ways to pay less for flights, from travelling off-peak and packing light to open-jaw routes, price alerts and the risky tricks to avoid.",
     headline: "Cheap flight tips: 12 practical ways to save",
@@ -251,7 +251,7 @@ export const blogPosts: PostInput[] = [
     category: "flights",
     status: "published",
     lastReviewed: "2026-11-27",
-    title: "Budget airline fees explained: what to check before you book",
+    title: "Budget airline fees explained: what to check",
     description:
       "A clear guide to budget airline fees: cabin bags, checked luggage, seats, check-in, payment and change fees, and how to compare the real price of a fare.",
     headline: "Budget airline fees explained",
@@ -716,7 +716,7 @@ export const blogPosts: PostInput[] = [
     category: "practical",
     status: "published",
     lastReviewed: "2026-11-09",
-    title: "Dummy ticket or flight itinerary for visa: what's accepted",
+    title: "Dummy ticket or flight itinerary for a visa",
     description:
       "What a dummy ticket or flight itinerary for a visa really is, what to submit with your application, the safe and legal options and how to check a booking.",
     headline: "Dummy ticket and flight itinerary for a visa: what is accepted",
@@ -895,7 +895,7 @@ export const blogPosts: PostInput[] = [
     category: "flights",
     status: "published",
     lastReviewed: "2026-10-21",
-    title: "Flight itinerary example: sample, meaning and how to read it",
+    title: "What is a flight itinerary? Example and meaning",
     description:
       "See a sample flight itinerary for a return trip and one with a connection, learn what each line means, and how it differs from an e-ticket and boarding pass.",
     headline: "Flight itinerary example: what it is and how to read one",
@@ -1159,7 +1159,7 @@ export const blogPosts: PostInput[] = [
     category: "flights",
     status: "published",
     lastReviewed: "2026-11-11",
-    title: "How airline ticket pricing works: how airlines set prices",
+    title: "How airline ticket pricing works",
     description:
       "How do airline ticket prices work? Fare classes, demand, competition and timing decide what you pay — and why the same seat costs different amounts.",
     headline:

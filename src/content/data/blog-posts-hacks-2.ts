@@ -19,7 +19,7 @@ export const hackPostsTwo: PostInput[] = [
     publishAt: "2026-11-09",
     lastReviewed: "2026-11-09",
     photo: "airport-to-city",
-    title: "Using your phone abroad: eSIM, roaming or local SIM?",
+    title: "Using your phone abroad: eSIM vs roaming vs SIM",
     description:
       "How to use your phone abroad without a surprise bill: roaming plans, travel eSIMs and local SIM cards compared, plus simple settings that save data.",
     headline: "Using your phone abroad: eSIM, roaming or local SIM?",

@@ -18,7 +18,7 @@ export const hackPosts: PostInput[] = [
     publishAt: "2026-11-09",
     lastReviewed: "2026-11-09",
     photo: "flight-tips",
-    title: "Travel hacks that actually work (and a few that don't)",
+    title: "Travel hacks that work (and a few that don't)",
     description:
       "Practical travel hacks for cheaper flights, lighter bags, smoother airports and better trips, plus the popular tricks that rarely work.",
     headline: "Travel hacks that actually work",
@@ -131,7 +131,7 @@ export const hackPosts: PostInput[] = [
     publishAt: "2026-11-09",
     lastReviewed: "2026-11-09",
     photo: "layover",
-    title: "Flight delayed or cancelled? Your rights and how to claim",
+    title: "Flight delayed or cancelled? Rights and claims",
     description:
       "What to do when your flight is delayed or cancelled: care at the airport, refunds and rebooking, EU and UK compensation rules, and how to make a claim.",
     headline: "Flight delayed or cancelled: your rights and how to claim",
@@ -247,7 +247,7 @@ export const hackPosts: PostInput[] = [
     publishAt: "2026-11-14",
     lastReviewed: "2026-11-09",
     photo: "airline-fees",
-    title: "Lost luggage: what to do when your bag doesn't arrive",
+    title: "Lost luggage: what to do when it goes missing",
     description:
       "Your checked bag didn't arrive? What to do before you leave the airport, how to claim for essentials, and what to do if a bag is damaged or lost for good.",
     headline: "Lost luggage: what to do when your bag doesn't arrive",
@@ -466,7 +466,7 @@ export const hackPosts: PostInput[] = [
     publishAt: "2026-11-28",
     lastReviewed: "2026-11-09",
     photo: "carry-on",
-    title: "Airport security tips: get through faster, stress-free",
+    title: "Airport security tips: get through faster",
     description:
       "How to get through airport security faster: packing liquids and electronics, what to wear, common mistakes and how rules differ between airports.",
     headline: "Airport security tips: get through faster",

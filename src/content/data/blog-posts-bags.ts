@@ -139,7 +139,7 @@ export const bagPosts: PostInput[] = [
     publishAt: "2026-11-12",
     lastReviewed: "2026-11-08",
     photo: "airline-fees",
-    title: "Personal item vs carry-on: what's the difference?",
+    title: "Personal item vs carry-on: the difference",
     description:
       "Personal item or carry-on bag? What each one means, where each goes on the plane, what your fare includes and how to choose the right bag for your trip.",
     headline: "Personal item vs carry-on: what's the difference?",
