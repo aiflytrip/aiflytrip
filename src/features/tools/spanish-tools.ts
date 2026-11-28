@@ -110,7 +110,7 @@ export const SPANISH_TOOLS: Record<LocalizedToolKey, LocalizedTool> = {
     },
     copy: {
       meta: {
-        title: "Medidas del equipaje de mano: ¿cabe bajo el asiento?",
+        title: "Equipaje de mano: ¿cabe bajo el asiento?",
         description:
           "Comprueba gratis si tu bolso, mochila o maleta cabe debajo del asiento o como equipaje de mano, cuánto sobra o falta y si girarla ayuda.",
       },
@@ -197,7 +197,7 @@ export const SPANISH_TOOLS: Record<LocalizedToolKey, LocalizedTool> = {
     },
     copy: {
       meta: {
-        title: "Calculadora de peso de la maleta: ¿pesa demasiado?",
+        title: "Peso de la maleta: ¿pesa demasiado?",
         description:
           "Calcula gratis cuánto pesa tu maleta de cabina o facturada según lo que llevas, compárala con tu límite y descubre qué sacar si te pasas.",
       },
@@ -272,7 +272,7 @@ export const SPANISH_TOOLS: Record<LocalizedToolKey, LocalizedTool> = {
     },
     copy: {
       meta: {
-        title: "Coste del equipaje: el precio real de un vuelo barato",
+        title: "Coste del equipaje: el precio de volar barato",
         description:
           "Suma gratis el equipaje, el asiento y otros cargos a las tarifas que comparas y descubre qué vuelo es de verdad el más barato, por persona y en total.",
       },

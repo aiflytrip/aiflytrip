@@ -58,7 +58,7 @@ type ToolsCopy = {
 const en: ToolsCopy = {
   hub: {
     meta: {
-      title: "Free travel tools: budget calculator, layover checker & more",
+      title: "Free travel tools: budget, layover & more",
       description:
         "Free travel tools from AIFlyTrip: a trip budget calculator, layover time checker, trip length planner and AI trip planner. No sign-up needed.",
     },
@@ -139,7 +139,7 @@ const en: ToolsCopy = {
   },
   budget: {
     meta: {
-      title: "Free trip budget calculator: estimate your travel costs",
+      title: "Free trip budget calculator: estimate costs",
       description:
         "Free travel budget calculator: add flights, accommodation, food, transport and activities to see your total trip cost, cost per person and per day.",
     },
@@ -223,7 +223,7 @@ const en: ToolsCopy = {
   },
   layover: {
     meta: {
-      title: "Layover time checker: is your connection long enough?",
+      title: "Layover time checker: is it long enough?",
       description:
         "Free layover time checker: see if your connection is comfortable, tight or risky based on terminals, passport control, bags and whether you're on one ticket.",
     },
@@ -292,7 +292,7 @@ const en: ToolsCopy = {
   },
   days: {
     meta: {
-      title: "How many days do I need? Free trip length planner",
+      title: "How many days do I need? Trip planner",
       description:
         "Free trip length planner: add your stops, pace and day trips to see how many days and nights you need, with days per place and a check against your time off.",
     },
@@ -365,7 +365,7 @@ const en: ToolsCopy = {
 const es: ToolsCopy = {
   hub: {
     meta: {
-      title: "Herramientas de viaje gratis: presupuesto, escalas y más",
+      title: "Herramientas de viaje gratis: presupuesto y más",
       description:
         "Herramientas de viaje gratis: calculadora de presupuesto, comprobador de escalas, planificador de la duración del viaje y planificador con IA. Sin registro.",
     },
@@ -530,7 +530,7 @@ const es: ToolsCopy = {
   },
   layover: {
     meta: {
-      title: "Tiempo de escala: ¿tienes tiempo para tu conexión?",
+      title: "Tiempo de escala: ¿tienes tiempo suficiente?",
       description:
         "Comprobador de escalas gratis: descubre si tu conexión es holgada, justa o arriesgada según la terminal, el control de pasaportes, el equipaje y tu billete.",
     },
@@ -599,7 +599,7 @@ const es: ToolsCopy = {
   },
   days: {
     meta: {
-      title: "¿Cuántos días necesito? Planificador de viaje gratis",
+      title: "¿Cuántos días necesito? Planificador gratis",
       description:
         "Planificador gratis de la duración del viaje: añade paradas, ritmo y excursiones para ver cuántos días y noches necesitas, con los días por lugar.",
     },
@@ -672,7 +672,7 @@ const es: ToolsCopy = {
 const fr: ToolsCopy = {
   hub: {
     meta: {
-      title: "Outils de voyage gratuits : budget, correspondances et plus",
+      title: "Outils de voyage gratuits : budget et plus",
       description:
         "Outils de voyage gratuits : calculateur de budget, vérificateur de correspondance, planificateur de durée de voyage et planificateur IA. Sans inscription.",
     },

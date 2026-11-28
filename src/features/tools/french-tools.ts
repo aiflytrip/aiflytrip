@@ -19,7 +19,7 @@ export const FRENCH_TOOLS: Record<LocalizedToolKey, LocalizedTool> = {
     },
     copy: {
       meta: {
-        title: "Liste de valise : générateur gratuit pour tout voyage",
+        title: "Liste de valise : générateur gratuit",
         description:
           "Créez gratuitement votre liste de valise selon la durée, la météo, les bagages et les activités du voyage, avec un exemple de 7 jours à imprimer.",
       },
@@ -111,7 +111,7 @@ export const FRENCH_TOOLS: Record<LocalizedToolKey, LocalizedTool> = {
     },
     copy: {
       meta: {
-        title: "Taille bagage cabine : votre sac passe-t-il sous le siège ?",
+        title: "Bagage cabine : passe-t-il sous le siège ?",
         description:
           "Vérifiez gratuitement si votre sac, sac à dos ou valise passe sous le siège ou en cabine, de combien il dépasse et si le tourner peut aider.",
       },
@@ -198,7 +198,7 @@ export const FRENCH_TOOLS: Record<LocalizedToolKey, LocalizedTool> = {
     },
     copy: {
       meta: {
-        title: "Poids de la valise : votre bagage est-il trop lourd ?",
+        title: "Poids de la valise : est-il trop lourd ?",
         description:
           "Estimez gratuitement le poids de votre bagage cabine ou en soute d'après ce que vous emportez, comparez-le à votre limite et voyez quoi retirer.",
       },
@@ -273,7 +273,7 @@ export const FRENCH_TOOLS: Record<LocalizedToolKey, LocalizedTool> = {
     },
     copy: {
       meta: {
-        title: "Frais de bagages : le vrai prix d'un vol pas cher",
+        title: "Frais de bagages : prix d'un vol pas cher",
         description:
           "Ajoutez gratuitement bagages, siège et autres frais aux billets que vous comparez et voyez quel vol est vraiment le moins cher, par personne et au total.",
       },

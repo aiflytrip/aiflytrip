@@ -47,7 +47,7 @@ export const DESTINATION_COPY: Record<DestinationLocale, DestinationCopy> = {
       path: DESTINATION_HUB.en,
       crumb: "Destinations",
       meta: {
-        title: "Free destination travel guides: plan your next trip",
+        title: "Destination travel guides: plan your next trip",
         description:
           "Travel planning guides for popular destinations: when to visit, how many days to spend, what to see, how to get around and practical tips.",
       },
@@ -91,7 +91,7 @@ export const DESTINATION_COPY: Record<DestinationLocale, DestinationCopy> = {
       path: DESTINATION_HUB.es,
       crumb: "Destinos",
       meta: {
-        title: "Guías de viaje por destino: planifica tu próximo viaje",
+        title: "Guías por destino: planifica tu próximo viaje",
         description:
           "Guías para planificar viajes a destinos populares: cuándo ir, cuántos días quedarse, qué ver, cómo moverse y consejos prácticos.",
       },

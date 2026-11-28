@@ -28,7 +28,7 @@ export const ENGLISH_TOOLS: Record<EnglishToolKey, EnglishTool> = {
     },
     copy: {
       meta: {
-        title: "Packing list generator: free checklist for any trip",
+        title: "Packing list generator: free checklist",
         description:
           "Free packing list generator: get a checklist for your trip length, weather, luggage and activities, plus a ready-made 7-day packing list to print.",
       },
@@ -120,7 +120,7 @@ export const ENGLISH_TOOLS: Record<EnglishToolKey, EnglishTool> = {
     },
     copy: {
       meta: {
-        title: "Bag size checker: will my bag fit under the seat?",
+        title: "Bag size checker: will it fit under the seat?",
         description:
           "Free bag size checker: see if your bag fits as a personal item under the seat or as a cabin bag, by how much, and whether turning it helps.",
       },
@@ -282,7 +282,7 @@ export const ENGLISH_TOOLS: Record<EnglishToolKey, EnglishTool> = {
     },
     copy: {
       meta: {
-        title: "Baggage fee calculator: the real cost of a cheap flight",
+        title: "Baggage fee calculator: cost of a cheap flight",
         description:
           "Free baggage fee calculator: add bag, seat and other fees to the fares you're comparing and see which flight is really cheapest, per person and in total.",
       },
