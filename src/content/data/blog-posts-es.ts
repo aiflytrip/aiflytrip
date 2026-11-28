@@ -19,7 +19,7 @@ export const spanishPosts: PostInput[] = [
     category: "flights",
     status: "published",
     lastReviewed: "2026-10-21",
-    title: "Cómo fijan las aerolíneas el precio de los vuelos",
+    title: "Cómo fijan las aerolíneas los precios",
     description:
       "Cómo ponen precio las aerolíneas a los billetes: clases tarifarias, demanda, competencia y antelación, y por qué el mismo asiento cuesta distinto.",
     headline:
@@ -146,7 +146,7 @@ export const spanishPosts: PostInput[] = [
     category: "itineraries",
     status: "published",
     lastReviewed: "2026-10-21",
-    title: "Ejemplo de itinerario de viaje y plantilla gratis",
+    title: "Itinerario de viaje: ejemplo y plantilla gratis",
     description:
       "Mira un ejemplo completo de itinerario de viaje de 3 días, copia nuestra plantilla gratis día a día y aprende a hacer el tuyo paso a paso.",
     headline: "Ejemplo de itinerario de viaje y plantilla: cómo hacer el tuyo",
@@ -433,7 +433,7 @@ export const spanishPosts: PostInput[] = [
     status: "published",
     publishAt: "2026-11-08",
     lastReviewed: "2026-11-08",
-    title: "¿Qué cabe debajo del asiento del avión? Guía práctica",
+    title: "¿Qué cabe debajo del asiento del avión?",
     description:
       "¿Cabe tu bolso o mochila debajo del asiento? Cómo funcionan los límites del artículo personal, qué bultos encajan mejor y cómo medir el tuyo.",
     headline: "¿Cabe mi bolso debajo del asiento? Guía del artículo personal",
@@ -555,7 +555,7 @@ export const spanishPosts: PostInput[] = [
     status: "published",
     publishAt: "2026-11-12",
     lastReviewed: "2026-11-08",
-    title: "Artículo personal o equipaje de mano: diferencias",
+    title: "Artículo personal vs equipaje de mano",
     description:
       "¿Artículo personal o maleta de cabina? Qué es cada uno, dónde va en el avión, qué incluye tu tarifa y cómo elegir el bulto adecuado para tu viaje.",
     headline: "Artículo personal y equipaje de mano: en qué se diferencian",
@@ -661,7 +661,7 @@ export const spanishPosts: PostInput[] = [
     status: "published",
     publishAt: "2026-11-19",
     lastReviewed: "2026-11-08",
-    title: "Equipaje de mano demasiado grande: qué pasa en la puerta",
+    title: "Equipaje de mano grande: qué pasa en la puerta",
     description:
       "Qué pasa si tu maleta de cabina o tu bolso no cabe en el medidor, qué sacar si va a bodega y cómo evitar el recargo en la puerta de embarque.",
     headline: "¿Tu equipaje de mano es demasiado grande? Qué pasa y qué hacer",

@@ -20,7 +20,7 @@ export const spanishFlightPosts: PostInput[] = [
     status: "published",
     publishAt: "2026-11-08",
     lastReviewed: "2026-11-08",
-    title: "Cómo encontrar vuelos baratos: método paso a paso",
+    title: "Cómo encontrar vuelos baratos paso a paso",
     description:
       "Un método práctico para encontrar vuelos más baratos: fechas flexibles, aeropuertos cercanos, tipos de tarifa, el coste total real y alertas de precio.",
     headline: "Cómo encontrar vuelos baratos: un método paso a paso",
@@ -245,7 +245,7 @@ export const spanishFlightPosts: PostInput[] = [
     status: "published",
     publishAt: "2026-11-08",
     lastReviewed: "2026-11-08",
-    title: "Cargos de las aerolíneas low cost: qué revisar antes",
+    title: "Cargos de aerolíneas low cost: qué revisar",
     description:
       "Los cargos de las aerolíneas de bajo coste: equipaje de mano, maleta facturada, asientos, facturación, pago y cambios, y cómo comparar el precio real.",
     headline: "Los cargos de las aerolíneas de bajo coste, explicados",
@@ -547,7 +547,7 @@ export const spanishFlightPosts: PostInput[] = [
     status: "published",
     publishAt: "2026-11-08",
     lastReviewed: "2026-11-08",
-    title: "Billete de salida del país: qué piden las aerolíneas",
+    title: "Billete de salida: qué piden las aerolíneas",
     description:
       "Por qué las aerolíneas piden un billete de salida del país, a quién se lo piden, qué suele servir y las opciones honestas si viajas solo con billete de ida.",
     headline: "Billete de salida del país: qué es y cómo demostrarlo",
@@ -672,7 +672,7 @@ export const spanishFlightPosts: PostInput[] = [
     status: "published",
     publishAt: "2026-11-08",
     lastReviewed: "2026-11-08",
-    title: "Mejores planificadores de viajes con IA gratis: 8 comparados",
+    title: "Mejores planificadores de viajes con IA gratis",
     description:
       "Comparamos 8 planificadores de viajes con IA gratis, de Gemini y ChatGPT a Mindtrip, Wanderlog y Layla: qué hace bien cada uno, qué es gratis y para quién es.",
     headline:
@@ -969,7 +969,7 @@ export const spanishFlightPosts: PostInput[] = [
     status: "published",
     publishAt: "2026-11-08",
     lastReviewed: "2026-11-08",
-    title: "¿Has perdido un vuelo de conexión? Qué hacer y tus derechos",
+    title: "¿Perdiste un vuelo de conexión? Qué hacer",
     description:
       "Qué hacer si pierdes un vuelo de conexión: a quién acudir primero, cómo te recolocan con un único billete o con billetes separados y tus derechos de asistencia.",
     headline: "Has perdido tu vuelo de conexión: qué hacer ahora",
@@ -1094,7 +1094,7 @@ export const spanishFlightPosts: PostInput[] = [
     status: "published",
     publishAt: "2026-11-08",
     lastReviewed: "2026-11-08",
-    title: "Vuelos con billetes separados: ¿merece la pena el riesgo?",
+    title: "Vuelos con billetes separados: ¿merece la pena?",
     description:
       "Qué es un vuelo «self-transfer» con billetes separados, en qué se diferencia de una escala normal, sus riesgos con maletas y fronteras, y cuándo compensa.",
     headline: "Vuelos con billetes separados: qué son y cuándo merecen la pena",

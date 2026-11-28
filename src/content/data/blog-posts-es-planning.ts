@@ -159,7 +159,7 @@ export const spanishPlanningPosts: PostInput[] = [
     status: "published",
     publishAt: "2026-11-08",
     lastReviewed: "2026-11-08",
-    title: "¿Cuántos días de viaje necesitas? Cómo elegir la duración",
+    title: "¿Cuántos días de viaje necesitas?",
     description:
       "Cómo decidir cuánto debe durar un viaje: una forma sencilla de contar los días, cuántas noches pasar en cada base y ejemplos de duración para distintos viajes.",
     headline: "¿Cuántos días necesitas para un viaje?",
@@ -286,7 +286,7 @@ export const spanishPlanningPosts: PostInput[] = [
     status: "published",
     publishAt: "2026-11-08",
     lastReviewed: "2026-11-08",
-    title: "Documentos para viajar: qué revisar antes de salir",
+    title: "Documentos para viajar: qué revisar antes",
     description:
       "Lista práctica de documentos y requisitos de entrada que revisar antes de un viaje internacional, con enlaces a las fuentes oficiales con las normas vigentes.",
     headline: "Documentos para viajar: qué revisar antes de salir",
@@ -556,7 +556,7 @@ export const spanishPlanningPosts: PostInput[] = [
     status: "published",
     publishAt: "2026-11-08",
     lastReviewed: "2026-11-08",
-    title: "Qué llevar en el equipaje de mano: lista práctica",
+    title: "Lista de equipaje de mano: qué llevar",
     description:
       "Lista práctica para viajar solo con equipaje de mano: qué llevar, cómo meterlo en la maleta de cabina, líquidos y baterías, y trucos para viajar ligero.",
     headline: "Qué llevar en el equipaje de mano para viajar solo con cabina",
@@ -682,7 +682,7 @@ export const spanishPlanningPosts: PostInput[] = [
     status: "published",
     publishAt: "2026-11-08",
     lastReviewed: "2026-11-08",
-    title: "Cómo combatir el jet lag: antes, durante y después",
+    title: "Cómo combatir el jet lag paso a paso",
     description:
       "Formas prácticas de reducir el jet lag: ajustar el sueño antes de volar, qué hacer en el avión y cómo la luz del día y los horarios te ayudan a adaptarte.",
     headline: "Cómo combatir el jet lag: antes, durante y después del vuelo",
@@ -789,7 +789,7 @@ export const spanishPlanningPosts: PostInput[] = [
     status: "published",
     publishAt: "2026-11-10",
     lastReviewed: "2026-11-08",
-    title: "Viajar en avión con niños: guía práctica para familias",
+    title: "Viajar en avión con niños: guía para familias",
     description:
       "Guía práctica para volar con niños: asientos juntos, comida infantil en el control, carritos y sillas de coche, documentos y cómo entretenerlos a bordo.",
     headline: "Viajar en avión con niños: guía práctica para familias",
@@ -1017,7 +1017,7 @@ export const spanishPlanningPosts: PostInput[] = [
     status: "published",
     publishAt: "2026-11-24",
     lastReviewed: "2026-11-08",
-    title: "Consejos para viajar solo: tu primer viaje en solitario",
+    title: "Viajar solo: consejos para tu primer viaje",
     description:
       "Consejos prácticos para viajar solo: elegir el primer destino, dónde alojarte, viajar seguro, conocer gente, comer solo y planear días a tu medida.",
     headline:
