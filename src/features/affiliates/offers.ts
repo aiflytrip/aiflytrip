@@ -129,6 +129,29 @@ export const AFFILIATE_OFFERS: AffiliateOffersBySlug = {
       url: "",
     },
   ],
+  "spain-7-days": [
+    {
+      provider: "Viator",
+      label: "Book Spain tours on Viator",
+      blurb:
+        "Guided tours, day trips and attraction tickets in Spain, bookable through Viator.",
+      url: "",
+    },
+    {
+      provider: "GetYourGuide",
+      label: "Book Spain tours on GetYourGuide",
+      blurb:
+        "Tours, experiences and attraction tickets in Spain, bookable through GetYourGuide.",
+      url: "",
+    },
+    {
+      provider: "Booking.com",
+      label: "Find places to stay in Spain on Booking.com",
+      blurb:
+        "Hotels, apartments and guesthouses in Spain, bookable through Booking.com.",
+      url: "",
+    },
+  ],
 
   // ---- Destination countries ---------------------------------------------
   france: [
@@ -223,6 +246,29 @@ export const AFFILIATE_OFFERS: AffiliateOffersBySlug = {
       url: "",
     },
   ],
+  spain: [
+    {
+      provider: "Viator",
+      label: "Book Spain tours on Viator",
+      blurb:
+        "Guided tours, day trips and attraction tickets in Spain, bookable through Viator.",
+      url: "",
+    },
+    {
+      provider: "GetYourGuide",
+      label: "Book Spain tours on GetYourGuide",
+      blurb:
+        "Tours, experiences and attraction tickets in Spain, bookable through GetYourGuide.",
+      url: "",
+    },
+    {
+      provider: "Booking.com",
+      label: "Find places to stay in Spain on Booking.com",
+      blurb:
+        "Hotels, apartments and guesthouses in Spain, bookable through Booking.com.",
+      url: "",
+    },
+  ],
 
   // ---- Destination cities --------------------------------------------------
   paris: [
@@ -314,6 +360,52 @@ export const AFFILIATE_OFFERS: AffiliateOffersBySlug = {
       label: "Find places to stay in Tokyo on Booking.com",
       blurb:
         "Hotels, apartments and guesthouses in Tokyo, bookable through Booking.com.",
+      url: "",
+    },
+  ],
+  madrid: [
+    {
+      provider: "Viator",
+      label: "Book Madrid tours on Viator",
+      blurb:
+        "Guided tours, day trips and attraction tickets in Madrid, bookable through Viator.",
+      url: "",
+    },
+    {
+      provider: "GetYourGuide",
+      label: "Book Madrid tours on GetYourGuide",
+      blurb:
+        "Tours, experiences and attraction tickets in Madrid, bookable through GetYourGuide.",
+      url: "",
+    },
+    {
+      provider: "Booking.com",
+      label: "Find places to stay in Madrid on Booking.com",
+      blurb:
+        "Hotels, apartments and guesthouses in Madrid, bookable through Booking.com.",
+      url: "",
+    },
+  ],
+  barcelona: [
+    {
+      provider: "Viator",
+      label: "Book Barcelona tours on Viator",
+      blurb:
+        "Guided tours, day trips and attraction tickets in Barcelona, bookable through Viator.",
+      url: "",
+    },
+    {
+      provider: "GetYourGuide",
+      label: "Book Barcelona tours on GetYourGuide",
+      blurb:
+        "Tours, experiences and attraction tickets in Barcelona, bookable through GetYourGuide.",
+      url: "",
+    },
+    {
+      provider: "Booking.com",
+      label: "Find places to stay in Barcelona on Booking.com",
+      blurb:
+        "Hotels, apartments and guesthouses in Barcelona, bookable through Booking.com.",
       url: "",
     },
   ],
