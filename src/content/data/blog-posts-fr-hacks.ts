@@ -337,7 +337,11 @@ export const frenchHackPosts: PostInput[] = [
       },
     ],
     related: {
-      guides: ["indemnisation-retard-de-vol", "astuces-de-voyage-qui-marchent"],
+      guides: [
+        "indemnisation-retard-de-vol",
+        "astuces-de-voyage-qui-marchent",
+        "conseils-controle-de-securite-aeroport",
+      ],
     },
     sources: [SOURCES.dgacBaggage, SOURCES.euAirRightsFr, SOURCES.ukCaaBaggage],
   },
