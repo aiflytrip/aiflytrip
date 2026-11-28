@@ -10,7 +10,7 @@ export const france: DestinationInput = {
   name: "France",
   status: "published",
   lastReviewed: "2026-10-02",
-  title: "France travel planning guide: when to go and how long",
+  title: "France travel guide: when to go and how long",
   description:
     "Plan a trip to France: the best time to visit, how many days you need, regions worth your time, getting around by train, and practical tips.",
   headline: "Planning a trip to France",
@@ -191,7 +191,7 @@ export const paris: DestinationInput = {
   name: "Paris",
   status: "published",
   lastReviewed: "2026-10-02",
-  title: "Paris travel planning guide: neighbourhoods, timing, tips",
+  title: "Paris travel guide: neighbourhoods and timing",
   description:
     "Plan your Paris trip: which neighbourhoods to explore, how many days to spend, when to visit, getting around by metro and practical tips for first-timers.",
   headline: "Planning a trip to Paris",
