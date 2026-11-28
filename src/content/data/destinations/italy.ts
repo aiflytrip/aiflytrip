@@ -10,7 +10,7 @@ export const italy: DestinationInput = {
   name: "Italy",
   status: "published",
   lastReviewed: "2026-10-02",
-  title: "Italy travel planning guide: regions, timing and routes",
+  title: "Italy travel guide: regions, timing, routes",
   description:
     "Plan a trip to Italy: the best time to visit, how many days you need, classic routes between Rome, Florence and Venice, train travel and practical tips.",
   headline: "Planning a trip to Italy",
@@ -196,7 +196,7 @@ export const rome: DestinationInput = {
   name: "Rome",
   status: "published",
   lastReviewed: "2026-10-02",
-  title: "Rome travel planning guide: sights, areas and timing",
+  title: "Rome travel guide: sights, areas and timing",
   description:
     "Plan your Rome trip: how many days to spend, when to visit, how to group the Colosseum, Vatican and historic centre, getting around and practical tips.",
   headline: "Planning a trip to Rome",

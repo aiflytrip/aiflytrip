@@ -20,7 +20,7 @@ export const spanishPlacePosts: PostInput[] = [
     status: "published",
     publishAt: "2026-11-08",
     lastReviewed: "2026-11-08",
-    title: "Del aeropuerto al centro: París, Roma, Tokio y Lisboa",
+    title: "Aeropuerto al centro: París, Roma, Tokio, Lisboa",
     description:
       "Cómo ir del aeropuerto al centro en París, Roma, Tokio y Lisboa: trenes, autobuses y taxis, y qué comprobar antes de aterrizar.",
     headline: "Cómo ir del aeropuerto al centro en París, Roma, Tokio y Lisboa",
@@ -485,7 +485,7 @@ export const spanishPlacePosts: PostInput[] = [
     status: "published",
     publishAt: "2026-11-28",
     lastReviewed: "2026-11-08",
-    title: "Viajar en Navidad y Año Nuevo: consejos prácticos",
+    title: "Viajar en Navidad y Año Nuevo: consejos",
     description:
       "Consejos para viajar en Navidad, Año Nuevo y Reyes: reservar pronto, aeropuertos llenos, retrasos por el tiempo, regalos en el control y horarios festivos.",
     headline:

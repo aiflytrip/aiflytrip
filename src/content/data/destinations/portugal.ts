@@ -10,7 +10,7 @@ export const portugal: DestinationInput = {
   name: "Portugal",
   status: "published",
   lastReviewed: "2026-10-02",
-  title: "Portugal travel planning guide: regions, timing, routes",
+  title: "Portugal travel guide: regions, timing, routes",
   description:
     "Plan a trip to Portugal: when to visit, how many days you need, a Lisbon–Porto route, the Algarve coast, getting around by train and practical tips.",
   headline: "Planning a trip to Portugal",
@@ -191,7 +191,7 @@ export const lisbon: DestinationInput = {
   name: "Lisbon",
   status: "published",
   lastReviewed: "2026-10-02",
-  title: "Lisbon travel planning guide: areas, timing and day trips",
+  title: "Lisbon travel guide: areas, timing, day trips",
   description:
     "Plan your Lisbon trip: which neighbourhoods to explore, how many days to spend, when to visit, trams and transport cards, and day trips to Sintra and Cascais.",
   headline: "Planning a trip to Lisbon",

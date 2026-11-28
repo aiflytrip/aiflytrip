@@ -20,7 +20,7 @@ export const spanishHackPosts: PostInput[] = [
     status: "published",
     publishAt: "2026-11-09",
     lastReviewed: "2026-11-09",
-    title: "Trucos de viaje que funcionan de verdad (y los que no)",
+    title: "Trucos de viaje que funcionan (y los que no)",
     description:
       "Trucos de viaje prácticos para pagar menos por los vuelos, viajar ligero, pasar el aeropuerto sin estrés y planificar mejor, y los que casi nunca funcionan.",
     headline: "Trucos de viaje que funcionan de verdad",
@@ -135,7 +135,7 @@ export const spanishHackPosts: PostInput[] = [
     status: "published",
     publishAt: "2026-11-09",
     lastReviewed: "2026-11-09",
-    title: "Vuelo retrasado o cancelado: derechos y reclamación",
+    title: "Vuelo retrasado o cancelado: tus derechos",
     description:
       "Qué hacer si tu vuelo se retrasa o se cancela: asistencia en el aeropuerto, reembolso o vuelo alternativo, la compensación en la UE y cómo reclamar.",
     headline: "Vuelo retrasado o cancelado: tus derechos y cómo reclamar",
@@ -372,7 +372,7 @@ export const spanishHackPosts: PostInput[] = [
     status: "published",
     publishAt: "2026-11-21",
     lastReviewed: "2026-11-09",
-    title: "¿Cuándo es el mejor momento para reservar vuelos?",
+    title: "¿Cuándo es mejor reservar vuelos?",
     description:
       "Con cuánta antelación reservar vuelos, por qué el día más barato para comprar es un mito y cómo elegir el momento en temporada alta, largo y corto radio.",
     headline: "¿Cuándo es el mejor momento para reservar vuelos?",
@@ -480,7 +480,7 @@ export const spanishHackPosts: PostInput[] = [
     status: "published",
     publishAt: "2026-11-28",
     lastReviewed: "2026-11-09",
-    title: "Control de seguridad del aeropuerto: consejos útiles",
+    title: "Control de seguridad del aeropuerto: consejos",
     description:
       "Cómo pasar el control de seguridad del aeropuerto más rápido: líquidos y aparatos electrónicos, qué ropa llevar, errores habituales y normas que cambian.",
     headline: "Control de seguridad del aeropuerto: cómo pasarlo más rápido",

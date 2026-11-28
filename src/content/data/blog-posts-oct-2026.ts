@@ -131,7 +131,7 @@ export const octoberPosts: PostInput[] = [
     publishAt: "2026-10-13",
     lastReviewed: "2026-10-03",
     photo: "layover",
-    title: "How much layover time do you need between flights?",
+    title: "How much layover time do you need?",
     description:
       "How to judge a safe connection time between flights: passport control, terminal changes, checked bags, separate tickets and what happens if you miss it.",
     headline: "How much layover time do you need?",
@@ -252,7 +252,7 @@ export const octoberPosts: PostInput[] = [
     publishAt: "2026-10-20",
     lastReviewed: "2026-10-03",
     photo: "carry-on",
-    title: "Carry-on packing list: travel with just a cabin bag",
+    title: "Carry-on packing list: cabin bag only",
     description:
       "A practical carry-on packing list: what to bring, how to fit it in a cabin bag, liquids and battery rules, and tips for travelling light for a week or more.",
     headline: "Carry-on packing list: how to travel with just a cabin bag",
@@ -381,7 +381,7 @@ export const octoberPosts: PostInput[] = [
     publishAt: "2026-10-27",
     lastReviewed: "2026-10-03",
     photo: "insurance",
-    title: "Travel insurance basics: what to check before you buy",
+    title: "Travel insurance basics: what to check",
     description:
       "A plain-English guide to travel insurance: medical cover, cancellation, pre-existing conditions, excesses and exclusions, and when to buy a policy.",
     headline: "Travel insurance basics: what to check before you buy",
@@ -505,7 +505,7 @@ export const octoberPosts: PostInput[] = [
     publishAt: "2026-10-15",
     lastReviewed: "2026-10-11",
     photo: "layover",
-    title: "Missed your connecting flight? What to do and your rights",
+    title: "Missed your connecting flight? What to do",
     description:
       "What to do if you miss a connecting flight: who to ask first, how rebooking works on one ticket or separate tickets, and your rights to care and compensation.",
     headline: "Missed your connecting flight: what to do next",
@@ -634,7 +634,7 @@ export const octoberPosts: PostInput[] = [
     publishAt: "2026-10-18",
     lastReviewed: "2026-10-11",
     photo: "flight-tips",
-    title: "Self-transfer flights: are separate tickets worth the risk?",
+    title: "Self-transfer flights: are they worth the risk?",
     description:
       "What a self-transfer flight is, how it differs from a normal connection, the risks with bags, border checks and delays, and when separate tickets make sense.",
     headline: "Self-transfer flights: what they are and when they are worth it",

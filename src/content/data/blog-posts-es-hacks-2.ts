@@ -21,7 +21,7 @@ export const spanishHackPostsTwo: PostInput[] = [
     status: "published",
     publishAt: "2026-11-09",
     lastReviewed: "2026-11-09",
-    title: "Usar el móvil en el extranjero: eSIM, roaming o SIM local",
+    title: "Usar el móvil en el extranjero: eSIM o roaming",
     description:
       "Cómo usar el móvil en el extranjero sin sustos en la factura: roaming, eSIM de viaje y SIM local comparados, y los ajustes que te ahorran datos.",
     headline: "Usar el móvil en el extranjero: ¿eSIM, roaming o SIM local?",
@@ -122,7 +122,7 @@ export const spanishHackPostsTwo: PostInput[] = [
     status: "published",
     publishAt: "2026-11-16",
     lastReviewed: "2026-11-09",
-    title: "¿Cuánta validez debe tener el pasaporte para viajar?",
+    title: "¿Cuánta validez debe tener el pasaporte?",
     description:
       "Por qué una aerolínea puede no dejarte embarcar con un pasaporte sin caducar: validez mínima, páginas en blanco y daños, y cómo comprobarlo antes de reservar.",
     headline: "¿Cuánta validez debe tener el pasaporte para viajar?",

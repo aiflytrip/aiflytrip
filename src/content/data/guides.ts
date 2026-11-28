@@ -11,7 +11,7 @@ export const guides: GuideInput[] = [
     category: "planning",
     status: "published",
     lastReviewed: "2026-10-11",
-    title: "How to plan a trip: a step-by-step travel planning guide",
+    title: "How to plan a trip: a step-by-step guide",
     description:
       "A practical, step-by-step guide to planning a trip: choosing dates and a destination, setting a budget, building an itinerary and preparing documents.",
     headline: "How to plan a trip, step by step",
@@ -139,7 +139,7 @@ export const guides: GuideInput[] = [
     category: "planning",
     status: "published",
     lastReviewed: "2026-10-11",
-    title: "How many days do you need? Choosing your trip length",
+    title: "How many days do you need for a trip?",
     description:
       "How to decide how long a trip should be: a simple way to count days, how many nights to spend per base and example trip lengths for city and multi-stop trips.",
     headline: "How many days do you need for a trip?",
@@ -260,7 +260,7 @@ export const guides: GuideInput[] = [
     category: "practical",
     status: "published",
     lastReviewed: "2026-10-16",
-    title: "Travel documents checklist: what to check before you go",
+    title: "Travel documents checklist: before you go",
     description:
       "A practical checklist of travel documents and entry requirements to check before an international trip, with links to official sources for the current rules.",
     headline: "Travel documents checklist: what to check before you go",

@@ -10,7 +10,7 @@ export const japan: DestinationInput = {
   name: "Japan",
   status: "published",
   lastReviewed: "2026-10-02",
-  title: "Japan travel planning guide: seasons, routes and rail",
+  title: "Japan travel guide: seasons, routes and rail",
   description:
     "Plan a trip to Japan: the best season to visit, how many days you need, a classic Tokyo–Kyoto–Osaka route, rail travel and practical first-timer tips.",
   headline: "Planning a trip to Japan",
@@ -197,7 +197,7 @@ export const tokyo: DestinationInput = {
   name: "Tokyo",
   status: "published",
   lastReviewed: "2026-10-02",
-  title: "Tokyo travel planning guide: neighbourhoods and timing",
+  title: "Tokyo travel guide: neighbourhoods, timing",
   description:
     "Plan your Tokyo trip: which neighbourhoods to explore, how many days to spend, when to visit, getting around by train and IC card, and easy day trips.",
   headline: "Planning a trip to Tokyo",

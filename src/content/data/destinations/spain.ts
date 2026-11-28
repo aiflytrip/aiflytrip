@@ -10,7 +10,7 @@ export const spain: DestinationInput = {
   name: "Spain",
   status: "published",
   lastReviewed: "2026-11-11",
-  title: "Spain travel planning guide: regions, timing, routes",
+  title: "Spain travel guide: regions, timing, routes",
   description:
     "Plan a trip to Spain: when to visit, how many days you need, a Madrid–Barcelona route, Andalusia and the north, high-speed trains and practical tips.",
   headline: "Planning a trip to Spain",
@@ -192,7 +192,7 @@ export const madrid: DestinationInput = {
   name: "Madrid",
   status: "published",
   lastReviewed: "2026-11-11",
-  title: "Madrid travel planning guide: areas, timing and day trips",
+  title: "Madrid travel guide: areas, timing, day trips",
   description:
     "Plan your Madrid trip: which neighbourhoods to explore, how many days to spend, when to visit, the Prado and the metro, and day trips to Toledo and Segovia.",
   headline: "Planning a trip to Madrid",
@@ -372,7 +372,7 @@ export const barcelona: DestinationInput = {
   name: "Barcelona",
   status: "published",
   lastReviewed: "2026-11-11",
-  title: "Barcelona travel planning guide: areas and Gaudí sights",
+  title: "Barcelona travel guide: areas and Gaudí sights",
   description:
     "Plan your Barcelona trip: Gaudí's landmarks, the Gothic Quarter and the beach, how many days to spend, when to visit, transport and day trips to Montserrat.",
   headline: "Planning a trip to Barcelona",

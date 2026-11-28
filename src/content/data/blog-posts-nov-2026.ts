@@ -17,7 +17,7 @@ export const novemberPosts: PostInput[] = [
     publishAt: "2026-11-03",
     lastReviewed: "2026-10-03",
     photo: "jet-lag",
-    title: "How to beat jet lag: tips before, during and after you fly",
+    title: "How to beat jet lag: before, during and after",
     description:
       "Practical ways to reduce jet lag: adjusting your sleep before you fly, what to do on the plane, and how daylight and timing help you adapt after you land.",
     headline: "How to beat jet lag: before, during and after your flight",
@@ -236,7 +236,7 @@ export const novemberPosts: PostInput[] = [
     publishAt: "2026-11-17",
     lastReviewed: "2026-10-03",
     photo: "budget-trip",
-    title: "How to plan a trip on a budget: a practical guide",
+    title: "How to plan a trip on a budget: practical tips",
     description:
       "How to plan an affordable trip: set a realistic budget, save on flights and places to stay, eat well for less, get around cheaply and avoid card fees.",
     headline: "How to plan a trip on a budget",

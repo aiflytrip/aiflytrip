@@ -12,7 +12,7 @@ export const japon: DestinationInput = {
   name: "Japón",
   status: "published",
   lastReviewed: "2026-11-08",
-  title: "Guía para viajar a Japón: estaciones, rutas y tren",
+  title: "Guía de Japón: estaciones, rutas y tren",
   description:
     "Planifica tu viaje a Japón: la mejor estación para ir, cuántos días necesitas, la ruta clásica Tokio–Kioto–Osaka, el tren y consejos para la primera vez.",
   headline: "Planificar un viaje a Japón",
