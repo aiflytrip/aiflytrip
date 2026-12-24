@@ -111,6 +111,7 @@ export const novemberPosts: PostInput[] = [
         "how-much-layover-time-do-you-need",
         "how-many-days-for-a-trip",
         "japan-rail-pass-is-it-worth-it",
+        "long-haul-flight-tips",
       ],
     },
     sources: [SOURCES.nhsJetLag, SOURCES.cdcJetLag],

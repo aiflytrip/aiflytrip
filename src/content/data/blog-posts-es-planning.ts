@@ -776,6 +776,7 @@ export const spanishPlanningPosts: PostInput[] = [
         "cuanto-tiempo-de-escala-necesito",
         "cuantos-dias-de-viaje",
         "japan-rail-pass-merece-la-pena",
+        "consejos-vuelos-largos",
       ],
     },
     sources: [SOURCES.nhsJetLag, SOURCES.cdcJetLag, SOURCES.esTravelHealth],
